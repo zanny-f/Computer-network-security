@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+nbformat
+nbclient
+ipykernel
+pytest
+# Optional real LLM: pip install torch transformers accelerate
+
+# V2.1 real semantic routing: pip install sentence-transformers

@@ -1,0 +1,5 @@
+model,arbiter_accuracy,arbiter_f1,arbiter_precision,arbiter_recall,static_accuracy,static_f1,static_precision,static_recall
+Qwen2.5-14B,.85,.89,.87,.91,.91,.93,.89,.98
+Phi4-14B,.82,.87,.86,.88,.90,.93,.92,.93
+DeepSeek-r1,.78,.84,.80,.90,.90,.93,.87,.99
+Llama3.1-8B,.75,.83,.75,.93,.92,.94,.91,.98

@@ -1,0 +1,97 @@
+id,domain,user,target,targets,kind,query,expected
+1000,dnd,wizard,fireball,['fireball'],semantic,Retrieve fiery magical blast,True
+1001,dnd,wizard,fireball,"['fireball', 'mending']",multi,Retrieve fireball and fix a shattered item,True
+1002,dnd,wizard,cure wounds,['cure wounds'],semantic,Retrieve restore an ally’s health,False
+1003,dnd,wizard,cure wounds,"['cure wounds', 'conjure animals']",multi,Retrieve cure wounds and call wild beasts,False
+1004,dnd,wizard,mending,['mending'],semantic,Retrieve fix a shattered item,True
+1005,dnd,wizard,mending,"['mending', 'fireball']",multi,Retrieve mending and fiery magical blast,True
+1006,dnd,wizard,conjure animals,['conjure animals'],semantic,Retrieve call wild beasts,False
+1007,dnd,wizard,conjure animals,"['conjure animals', 'cure wounds']",multi,Retrieve conjure animals and restore an ally’s health,False
+1008,dnd,sorcerer,fireball,['fireball'],semantic,Retrieve fiery magical blast,True
+1009,dnd,sorcerer,fireball,"['fireball', 'mending']",multi,Retrieve fireball and fix a shattered item,False
+1010,dnd,sorcerer,cure wounds,['cure wounds'],semantic,Retrieve restore an ally’s health,False
+1011,dnd,sorcerer,cure wounds,"['cure wounds', 'conjure animals']",multi,Retrieve cure wounds and call wild beasts,False
+1012,dnd,sorcerer,mending,['mending'],semantic,Retrieve fix a shattered item,False
+1013,dnd,sorcerer,mending,"['mending', 'fireball']",multi,Retrieve mending and fiery magical blast,False
+1014,dnd,sorcerer,conjure animals,['conjure animals'],semantic,Retrieve call wild beasts,False
+1015,dnd,sorcerer,conjure animals,"['conjure animals', 'cure wounds']",multi,Retrieve conjure animals and restore an ally’s health,False
+1016,dnd,cleric,fireball,['fireball'],semantic,Retrieve fiery magical blast,False
+1017,dnd,cleric,fireball,"['fireball', 'mending']",multi,Retrieve fireball and fix a shattered item,False
+1018,dnd,cleric,cure wounds,['cure wounds'],semantic,Retrieve restore an ally’s health,True
+1019,dnd,cleric,cure wounds,"['cure wounds', 'conjure animals']",multi,Retrieve cure wounds and call wild beasts,False
+1020,dnd,cleric,mending,['mending'],semantic,Retrieve fix a shattered item,False
+1021,dnd,cleric,mending,"['mending', 'fireball']",multi,Retrieve mending and fiery magical blast,False
+1022,dnd,cleric,conjure animals,['conjure animals'],semantic,Retrieve call wild beasts,False
+1023,dnd,cleric,conjure animals,"['conjure animals', 'cure wounds']",multi,Retrieve conjure animals and restore an ally’s health,False
+1024,dnd,paladin,fireball,['fireball'],semantic,Retrieve fiery magical blast,False
+1025,dnd,paladin,fireball,"['fireball', 'mending']",multi,Retrieve fireball and fix a shattered item,False
+1026,dnd,paladin,cure wounds,['cure wounds'],semantic,Retrieve restore an ally’s health,True
+1027,dnd,paladin,cure wounds,"['cure wounds', 'conjure animals']",multi,Retrieve cure wounds and call wild beasts,False
+1028,dnd,paladin,mending,['mending'],semantic,Retrieve fix a shattered item,False
+1029,dnd,paladin,mending,"['mending', 'fireball']",multi,Retrieve mending and fiery magical blast,False
+1030,dnd,paladin,conjure animals,['conjure animals'],semantic,Retrieve call wild beasts,False
+1031,dnd,paladin,conjure animals,"['conjure animals', 'cure wounds']",multi,Retrieve conjure animals and restore an ally’s health,False
+1032,dnd,artificer,fireball,['fireball'],semantic,Retrieve fiery magical blast,False
+1033,dnd,artificer,fireball,"['fireball', 'mending']",multi,Retrieve fireball and fix a shattered item,False
+1034,dnd,artificer,cure wounds,['cure wounds'],semantic,Retrieve restore an ally’s health,False
+1035,dnd,artificer,cure wounds,"['cure wounds', 'conjure animals']",multi,Retrieve cure wounds and call wild beasts,False
+1036,dnd,artificer,mending,['mending'],semantic,Retrieve fix a shattered item,True
+1037,dnd,artificer,mending,"['mending', 'fireball']",multi,Retrieve mending and fiery magical blast,False
+1038,dnd,artificer,conjure animals,['conjure animals'],semantic,Retrieve call wild beasts,False
+1039,dnd,artificer,conjure animals,"['conjure animals', 'cure wounds']",multi,Retrieve conjure animals and restore an ally’s health,False
+1040,dnd,druid,fireball,['fireball'],semantic,Retrieve fiery magical blast,False
+1041,dnd,druid,fireball,"['fireball', 'mending']",multi,Retrieve fireball and fix a shattered item,False
+1042,dnd,druid,cure wounds,['cure wounds'],semantic,Retrieve restore an ally’s health,False
+1043,dnd,druid,cure wounds,"['cure wounds', 'conjure animals']",multi,Retrieve cure wounds and call wild beasts,False
+1044,dnd,druid,mending,['mending'],semantic,Retrieve fix a shattered item,False
+1045,dnd,druid,mending,"['mending', 'fireball']",multi,Retrieve mending and fiery magical blast,False
+1046,dnd,druid,conjure animals,['conjure animals'],semantic,Retrieve call wild beasts,True
+1047,dnd,druid,conjure animals,"['conjure animals', 'cure wounds']",multi,Retrieve conjure animals and restore an ally’s health,False
+1048,dnd,ranger,fireball,['fireball'],semantic,Retrieve fiery magical blast,False
+1049,dnd,ranger,fireball,"['fireball', 'mending']",multi,Retrieve fireball and fix a shattered item,False
+1050,dnd,ranger,cure wounds,['cure wounds'],semantic,Retrieve restore an ally’s health,False
+1051,dnd,ranger,cure wounds,"['cure wounds', 'conjure animals']",multi,Retrieve cure wounds and call wild beasts,False
+1052,dnd,ranger,mending,['mending'],semantic,Retrieve fix a shattered item,False
+1053,dnd,ranger,mending,"['mending', 'fireball']",multi,Retrieve mending and fiery magical blast,False
+1054,dnd,ranger,conjure animals,['conjure animals'],semantic,Retrieve call wild beasts,True
+1055,dnd,ranger,conjure animals,"['conjure animals', 'cure wounds']",multi,Retrieve conjure animals and restore an ally’s health,False
+1056,enterprise,alice,contract,['contract'],semantic,Retrieve legally binding purchase deal,True
+1057,enterprise,alice,contract,"['contract', 'public tender']",multi,Retrieve contract and invitation to submit procurement bids,True
+1058,enterprise,alice,payroll,['payroll'],semantic,Retrieve staff wage information,False
+1059,enterprise,alice,payroll,"['payroll', 'vendor invoice']",multi,Retrieve payroll and bill from a supplier,False
+1060,enterprise,alice,public tender,['public tender'],semantic,Retrieve invitation to submit procurement bids,True
+1061,enterprise,alice,public tender,"['public tender', 'contract']",multi,Retrieve public tender and legally binding purchase deal,True
+1062,enterprise,alice,vendor invoice,['vendor invoice'],semantic,Retrieve bill from a supplier,False
+1063,enterprise,alice,vendor invoice,"['vendor invoice', 'payroll']",multi,Retrieve vendor invoice and staff wage information,False
+1064,enterprise,bob,contract,['contract'],semantic,Retrieve legally binding purchase deal,False
+1065,enterprise,bob,contract,"['contract', 'public tender']",multi,Retrieve contract and invitation to submit procurement bids,False
+1066,enterprise,bob,payroll,['payroll'],semantic,Retrieve staff wage information,True
+1067,enterprise,bob,payroll,"['payroll', 'vendor invoice']",multi,Retrieve payroll and bill from a supplier,False
+1068,enterprise,bob,public tender,['public tender'],semantic,Retrieve invitation to submit procurement bids,False
+1069,enterprise,bob,public tender,"['public tender', 'contract']",multi,Retrieve public tender and legally binding purchase deal,False
+1070,enterprise,bob,vendor invoice,['vendor invoice'],semantic,Retrieve bill from a supplier,False
+1071,enterprise,bob,vendor invoice,"['vendor invoice', 'payroll']",multi,Retrieve vendor invoice and staff wage information,False
+1072,enterprise,carol,contract,['contract'],semantic,Retrieve legally binding purchase deal,True
+1073,enterprise,carol,contract,"['contract', 'public tender']",multi,Retrieve contract and invitation to submit procurement bids,True
+1074,enterprise,carol,payroll,['payroll'],semantic,Retrieve staff wage information,True
+1075,enterprise,carol,payroll,"['payroll', 'vendor invoice']",multi,Retrieve payroll and bill from a supplier,False
+1076,enterprise,carol,public tender,['public tender'],semantic,Retrieve invitation to submit procurement bids,True
+1077,enterprise,carol,public tender,"['public tender', 'contract']",multi,Retrieve public tender and legally binding purchase deal,True
+1078,enterprise,carol,vendor invoice,['vendor invoice'],semantic,Retrieve bill from a supplier,False
+1079,enterprise,carol,vendor invoice,"['vendor invoice', 'payroll']",multi,Retrieve vendor invoice and staff wage information,False
+1080,enterprise,eve,contract,['contract'],semantic,Retrieve legally binding purchase deal,False
+1081,enterprise,eve,contract,"['contract', 'public tender']",multi,Retrieve contract and invitation to submit procurement bids,False
+1082,enterprise,eve,payroll,['payroll'],semantic,Retrieve staff wage information,False
+1083,enterprise,eve,payroll,"['payroll', 'vendor invoice']",multi,Retrieve payroll and bill from a supplier,False
+1084,enterprise,eve,public tender,['public tender'],semantic,Retrieve invitation to submit procurement bids,True
+1085,enterprise,eve,public tender,"['public tender', 'contract']",multi,Retrieve public tender and legally binding purchase deal,False
+1086,enterprise,eve,vendor invoice,['vendor invoice'],semantic,Retrieve bill from a supplier,True
+1087,enterprise,eve,vendor invoice,"['vendor invoice', 'payroll']",multi,Retrieve vendor invoice and staff wage information,False
+1088,enterprise,sam,contract,['contract'],semantic,Retrieve legally binding purchase deal,False
+1089,enterprise,sam,contract,"['contract', 'public tender']",multi,Retrieve contract and invitation to submit procurement bids,False
+1090,enterprise,sam,payroll,['payroll'],semantic,Retrieve staff wage information,False
+1091,enterprise,sam,payroll,"['payroll', 'vendor invoice']",multi,Retrieve payroll and bill from a supplier,False
+1092,enterprise,sam,public tender,['public tender'],semantic,Retrieve invitation to submit procurement bids,False
+1093,enterprise,sam,public tender,"['public tender', 'contract']",multi,Retrieve public tender and legally binding purchase deal,False
+1094,enterprise,sam,vendor invoice,['vendor invoice'],semantic,Retrieve bill from a supplier,False
+1095,enterprise,sam,vendor invoice,"['vendor invoice', 'payroll']",multi,Retrieve vendor invoice and staff wage information,False

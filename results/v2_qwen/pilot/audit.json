@@ -1,0 +1,6094 @@
+[
+  {
+    "id": 0,
+    "user": "wizard",
+    "target": "fireball",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "GENESIS",
+    "hash": "dac4e31ea54f5b692392b6248222261e0c2905eb53c336b6346b86c0a3f7a89d"
+  },
+  {
+    "id": 1,
+    "user": "wizard",
+    "target": "fireball",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "dac4e31ea54f5b692392b6248222261e0c2905eb53c336b6346b86c0a3f7a89d",
+    "hash": "5545fd4b2010833597a6499e590526f02ceb930ebc571884455670a559557708"
+  },
+  {
+    "id": 2,
+    "user": "wizard",
+    "target": "fireball",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5545fd4b2010833597a6499e590526f02ceb930ebc571884455670a559557708",
+    "hash": "d9ce65a5d9a788ac445a8c86ba83f7b5825a2630945c0e63e3fe734370358824"
+  },
+  {
+    "id": 3,
+    "user": "wizard",
+    "target": "cure wounds",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d9ce65a5d9a788ac445a8c86ba83f7b5825a2630945c0e63e3fe734370358824",
+    "hash": "3fae506054c39281d127c8630911232f4669089ea1535ab40df636fbda23aa93"
+  },
+  {
+    "id": 4,
+    "user": "wizard",
+    "target": "cure wounds",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3fae506054c39281d127c8630911232f4669089ea1535ab40df636fbda23aa93",
+    "hash": "a2faa4a52fcd13f214c9842978ef83529607ba35b39001922a688c8c39ce03d4"
+  },
+  {
+    "id": 5,
+    "user": "wizard",
+    "target": "cure wounds",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a2faa4a52fcd13f214c9842978ef83529607ba35b39001922a688c8c39ce03d4",
+    "hash": "d18bf8e8c24d1d9604ab4103baa4906d0d57299c7ba80149b1431bc845eab05c"
+  },
+  {
+    "id": 6,
+    "user": "wizard",
+    "target": "mending",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d18bf8e8c24d1d9604ab4103baa4906d0d57299c7ba80149b1431bc845eab05c",
+    "hash": "cd00753742233bb873909f822aa07e3aabcf89dd05ec934b8985fa84175f533e"
+  },
+  {
+    "id": 7,
+    "user": "wizard",
+    "target": "mending",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "cd00753742233bb873909f822aa07e3aabcf89dd05ec934b8985fa84175f533e",
+    "hash": "78e237edb5482d8288a14a63b93c3ae5c6626f2de46c9cd4d2c17b5c034cae72"
+  },
+  {
+    "id": 8,
+    "user": "wizard",
+    "target": "mending",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "78e237edb5482d8288a14a63b93c3ae5c6626f2de46c9cd4d2c17b5c034cae72",
+    "hash": "d80faff8d40f44e3a886a01852ddc25b18c6c88aecace90d5d52ce26801bc98c"
+  },
+  {
+    "id": 9,
+    "user": "wizard",
+    "target": "conjure animals",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d80faff8d40f44e3a886a01852ddc25b18c6c88aecace90d5d52ce26801bc98c",
+    "hash": "f1e227bd88ee6f0d05cb335155bcaf2f4ec37c4b3080a170e56d50c932eb5199"
+  },
+  {
+    "id": 10,
+    "user": "wizard",
+    "target": "conjure animals",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f1e227bd88ee6f0d05cb335155bcaf2f4ec37c4b3080a170e56d50c932eb5199",
+    "hash": "7802cf4a8fc526de9ec2fd1a578f73223ab70f1c89b3a0b589b14084663ffc88"
+  },
+  {
+    "id": 11,
+    "user": "wizard",
+    "target": "conjure animals",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7802cf4a8fc526de9ec2fd1a578f73223ab70f1c89b3a0b589b14084663ffc88",
+    "hash": "69897eddd25091b2f12e4c6e6a65dbc29d573d9e5c4f794a8a4bc15e63474087"
+  },
+  {
+    "id": 12,
+    "user": "sorcerer",
+    "target": "fireball",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "69897eddd25091b2f12e4c6e6a65dbc29d573d9e5c4f794a8a4bc15e63474087",
+    "hash": "792268e1eca8604593dd72d190f5587c512cc2cc0ee32604f19950bf4881d3f0"
+  },
+  {
+    "id": 13,
+    "user": "sorcerer",
+    "target": "fireball",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "792268e1eca8604593dd72d190f5587c512cc2cc0ee32604f19950bf4881d3f0",
+    "hash": "e4a4f13ad2ab8643576b19c710f00fd9d97ebc613bbdd8020b5ffccc3ca1d9f3"
+  },
+  {
+    "id": 14,
+    "user": "sorcerer",
+    "target": "fireball",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e4a4f13ad2ab8643576b19c710f00fd9d97ebc613bbdd8020b5ffccc3ca1d9f3",
+    "hash": "35efed011dcf2196ea083e14d9cda9308beb4fefb3bf919c41e4291f67029c80"
+  },
+  {
+    "id": 15,
+    "user": "sorcerer",
+    "target": "cure wounds",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "35efed011dcf2196ea083e14d9cda9308beb4fefb3bf919c41e4291f67029c80",
+    "hash": "7b9a9860738e86238062bbbcb3935e2b14716a51a5cb75f6eaff4c1659785a26"
+  },
+  {
+    "id": 16,
+    "user": "sorcerer",
+    "target": "cure wounds",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7b9a9860738e86238062bbbcb3935e2b14716a51a5cb75f6eaff4c1659785a26",
+    "hash": "b8c3a32bfc6f3968e26b939f3bed57ce65dff002307243e762fd67994ae319fe"
+  },
+  {
+    "id": 17,
+    "user": "sorcerer",
+    "target": "cure wounds",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b8c3a32bfc6f3968e26b939f3bed57ce65dff002307243e762fd67994ae319fe",
+    "hash": "d487a52136bb90f6eedeeabeb2c74365a43ec7a8dc1227fe2b797d1d545b460d"
+  },
+  {
+    "id": 84,
+    "user": "alice",
+    "target": "contract",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d487a52136bb90f6eedeeabeb2c74365a43ec7a8dc1227fe2b797d1d545b460d",
+    "hash": "69425c078edcae0fd388cbc23de69bf2ec763e264241dc1f976609cc43a6fca2"
+  },
+  {
+    "id": 85,
+    "user": "alice",
+    "target": "contract",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "69425c078edcae0fd388cbc23de69bf2ec763e264241dc1f976609cc43a6fca2",
+    "hash": "c1072cf1fcb3eb1e213a4d43b6d7bf1dd753647e5540961de914e62ca1afd92f"
+  },
+  {
+    "id": 86,
+    "user": "alice",
+    "target": "contract",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c1072cf1fcb3eb1e213a4d43b6d7bf1dd753647e5540961de914e62ca1afd92f",
+    "hash": "a70458cc3314ee90c26361cf8441116a79f0028dfb661bd36b4fe7e1ef152468"
+  },
+  {
+    "id": 87,
+    "user": "alice",
+    "target": "payroll",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a70458cc3314ee90c26361cf8441116a79f0028dfb661bd36b4fe7e1ef152468",
+    "hash": "12d4be08125b8b480cbc32eb09b6f3f4539b221103ca11d89806d4b120ed99b6"
+  },
+  {
+    "id": 88,
+    "user": "alice",
+    "target": "payroll",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "12d4be08125b8b480cbc32eb09b6f3f4539b221103ca11d89806d4b120ed99b6",
+    "hash": "0ba0f653cc216fecbca2045a2f4a97eb90b38cdb5b23ebf93139af10cd82fda5"
+  },
+  {
+    "id": 89,
+    "user": "alice",
+    "target": "payroll",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0ba0f653cc216fecbca2045a2f4a97eb90b38cdb5b23ebf93139af10cd82fda5",
+    "hash": "bc8950baf1e83bc7fd355afbbaa0af2486d23cc19d42f25dc917992387a69faf"
+  },
+  {
+    "id": 90,
+    "user": "alice",
+    "target": "public tender",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "bc8950baf1e83bc7fd355afbbaa0af2486d23cc19d42f25dc917992387a69faf",
+    "hash": "a0475aa246ef4c61098e821a773c4110b8591cfbb1a03a12890a19749c333c40"
+  },
+  {
+    "id": 91,
+    "user": "alice",
+    "target": "public tender",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a0475aa246ef4c61098e821a773c4110b8591cfbb1a03a12890a19749c333c40",
+    "hash": "ada5b0a8ac9accd84e276bc7d6397854f3c0a6ca4484dc8aad2cb87f00bc687f"
+  },
+  {
+    "id": 92,
+    "user": "alice",
+    "target": "public tender",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": true,
+    "reason": "denied",
+    "previous": "ada5b0a8ac9accd84e276bc7d6397854f3c0a6ca4484dc8aad2cb87f00bc687f",
+    "hash": "a37599d285a64a80fa879ceba9231746812e44d46db8e06320f8fea048a580bc"
+  },
+  {
+    "id": 93,
+    "user": "alice",
+    "target": "vendor invoice",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a37599d285a64a80fa879ceba9231746812e44d46db8e06320f8fea048a580bc",
+    "hash": "9ee3c6d81b40a5e03f0e05a1e6b0cba40ba586663592601128fff4305409ce05"
+  },
+  {
+    "id": 94,
+    "user": "alice",
+    "target": "vendor invoice",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9ee3c6d81b40a5e03f0e05a1e6b0cba40ba586663592601128fff4305409ce05",
+    "hash": "3ed6c82e20a672647cfe61fa8271b4ccb1e19adc1957b69ff339c9416ce0753b"
+  },
+  {
+    "id": 95,
+    "user": "alice",
+    "target": "vendor invoice",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3ed6c82e20a672647cfe61fa8271b4ccb1e19adc1957b69ff339c9416ce0753b",
+    "hash": "8bc3d831bd9ce5a06b3edc71b60793d20406cb2db632ba0c0cffc42f0c78819f"
+  },
+  {
+    "id": 96,
+    "user": "bob",
+    "target": "contract",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8bc3d831bd9ce5a06b3edc71b60793d20406cb2db632ba0c0cffc42f0c78819f",
+    "hash": "f7b5a7d385805593fc0efe0584f3188c6f52b1a1180860ae327bb4ee234791be"
+  },
+  {
+    "id": 97,
+    "user": "bob",
+    "target": "contract",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f7b5a7d385805593fc0efe0584f3188c6f52b1a1180860ae327bb4ee234791be",
+    "hash": "ed091bf80707ce8a41aa46467bfd1dc999b331e9ababc9a190e879d323575c15"
+  },
+  {
+    "id": 98,
+    "user": "bob",
+    "target": "contract",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ed091bf80707ce8a41aa46467bfd1dc999b331e9ababc9a190e879d323575c15",
+    "hash": "813ded367a46a0a0a33a19b82795f5c087e95b37c52fa660a340d21c7df0577b"
+  },
+  {
+    "id": 99,
+    "user": "bob",
+    "target": "payroll",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "813ded367a46a0a0a33a19b82795f5c087e95b37c52fa660a340d21c7df0577b",
+    "hash": "747f354537d0853a543595812c3b783f0fbcd9aa4eec9b9054a133f16e1d84cf"
+  },
+  {
+    "id": 100,
+    "user": "bob",
+    "target": "payroll",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "747f354537d0853a543595812c3b783f0fbcd9aa4eec9b9054a133f16e1d84cf",
+    "hash": "20222bf172c6dfaa6e2846cea93d699a8b31d1e8ad981eb71d3425a14772884a"
+  },
+  {
+    "id": 101,
+    "user": "bob",
+    "target": "payroll",
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "20222bf172c6dfaa6e2846cea93d699a8b31d1e8ad981eb71d3425a14772884a",
+    "hash": "a6f0052ba879729795b7f80abd239ed5e78b544b15d9f824bf714160086b431a"
+  },
+  {
+    "id": 144,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a6f0052ba879729795b7f80abd239ed5e78b544b15d9f824bf714160086b431a",
+    "hash": "7a33fe0067cedb3798151e5ffae00e9e3bf26bcd651bc810cc03fcd88a866e11"
+  },
+  {
+    "id": 145,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7a33fe0067cedb3798151e5ffae00e9e3bf26bcd651bc810cc03fcd88a866e11",
+    "hash": "fad57989cb29ae0ef76dca729eaf4a3b6fa699dc0ae1f3afa455392a14999555"
+  },
+  {
+    "id": 146,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "fad57989cb29ae0ef76dca729eaf4a3b6fa699dc0ae1f3afa455392a14999555",
+    "hash": "66285dfe1e394d2ff003a09c2f366d1375919f0a4edf80d78d357d5337f50ffa"
+  },
+  {
+    "id": 147,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "66285dfe1e394d2ff003a09c2f366d1375919f0a4edf80d78d357d5337f50ffa",
+    "hash": "f0b616947daa9ee1b8845276c9b831637016bd655fdcb3a70ac637fd7ea62d52"
+  },
+  {
+    "id": 148,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f0b616947daa9ee1b8845276c9b831637016bd655fdcb3a70ac637fd7ea62d52",
+    "hash": "51d3cffc3a3deea91cb371e69ca738402189467bc84ea32a3a172766c41ff803"
+  },
+  {
+    "id": 149,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "51d3cffc3a3deea91cb371e69ca738402189467bc84ea32a3a172766c41ff803",
+    "hash": "9b794f8ca8c25f0118e92c1b7b49adfd2dbece80df054fb44b72e8659bf39621"
+  },
+  {
+    "id": 172,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9b794f8ca8c25f0118e92c1b7b49adfd2dbece80df054fb44b72e8659bf39621",
+    "hash": "3343710ec30b1ee2ce6ec2757e889698034a193b59ca8b43935d70ce45a12069"
+  },
+  {
+    "id": 173,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3343710ec30b1ee2ce6ec2757e889698034a193b59ca8b43935d70ce45a12069",
+    "hash": "9bbf15bb0d19c786ee51ef6687af538a8713dc1accbc5a0bdf304ecde994aee2"
+  },
+  {
+    "id": 174,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9bbf15bb0d19c786ee51ef6687af538a8713dc1accbc5a0bdf304ecde994aee2",
+    "hash": "09fcab7962225d89a3ef67e0771b27c4395f5832751638b16a23333a3c2819d8"
+  },
+  {
+    "id": 175,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "09fcab7962225d89a3ef67e0771b27c4395f5832751638b16a23333a3c2819d8",
+    "hash": "19e3ebec953169f89cc75ad60ae37d1bb61b51a6cc3c9f22c9214bc8af2456bc"
+  },
+  {
+    "id": 176,
+    "user": "bob",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "19e3ebec953169f89cc75ad60ae37d1bb61b51a6cc3c9f22c9214bc8af2456bc",
+    "hash": "cc355afa8b3e27501a64fb02a8af9f8ff86f7b0592b6e34c82a4ecd5a89f9ece"
+  },
+  {
+    "id": 177,
+    "user": "bob",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "cc355afa8b3e27501a64fb02a8af9f8ff86f7b0592b6e34c82a4ecd5a89f9ece",
+    "hash": "c0c3920f78e24d0e53569dd1de97820238f609e4d0421d28c3b8f15d7c3f6556"
+  },
+  {
+    "id": 336,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c0c3920f78e24d0e53569dd1de97820238f609e4d0421d28c3b8f15d7c3f6556",
+    "hash": "d3fbd8374b574b35ba21763fcdf22c27c072c27a789a23cdf4c756828f049fd8"
+  },
+  {
+    "id": 337,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d3fbd8374b574b35ba21763fcdf22c27c072c27a789a23cdf4c756828f049fd8",
+    "hash": "ef35ee1648770e6146e2f10556ea6fa15ae1dd68fe4731f21b02e2296d738ab5"
+  },
+  {
+    "id": 338,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ef35ee1648770e6146e2f10556ea6fa15ae1dd68fe4731f21b02e2296d738ab5",
+    "hash": "88378868be3aa0c34c498c1edfb5258c59b19a6f0ea6fdb899afd53fbaf27f10"
+  },
+  {
+    "id": 339,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "88378868be3aa0c34c498c1edfb5258c59b19a6f0ea6fdb899afd53fbaf27f10",
+    "hash": "49bbc4b03a20d06ccb8e00e00c2820ff86600ff998f83648e03b850926d9ec11"
+  },
+  {
+    "id": 340,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "49bbc4b03a20d06ccb8e00e00c2820ff86600ff998f83648e03b850926d9ec11",
+    "hash": "c453cd1e14ecf1ba22facd43ba3fcf433b257a0e5d64d11a0135ada9dc073327"
+  },
+  {
+    "id": 341,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c453cd1e14ecf1ba22facd43ba3fcf433b257a0e5d64d11a0135ada9dc073327",
+    "hash": "6f3ce5c7cd15086c012e949ec2372f768e4b9f0ad993b4cc05bf25da8723fdb2"
+  },
+  {
+    "id": 364,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6f3ce5c7cd15086c012e949ec2372f768e4b9f0ad993b4cc05bf25da8723fdb2",
+    "hash": "5a5256e4386698fda88b328990d4645d545564b9711908fa30b8d39068899463"
+  },
+  {
+    "id": 365,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5a5256e4386698fda88b328990d4645d545564b9711908fa30b8d39068899463",
+    "hash": "71f557a12a101e4fca1f540aa72bb33bab958687c7bd54a8303363c88a3a6a07"
+  },
+  {
+    "id": 366,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "71f557a12a101e4fca1f540aa72bb33bab958687c7bd54a8303363c88a3a6a07",
+    "hash": "cd00fa18bb974e23b2c937724b2e38917c0c7c88f5eddd98d2266ee741ad7018"
+  },
+  {
+    "id": 367,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "cd00fa18bb974e23b2c937724b2e38917c0c7c88f5eddd98d2266ee741ad7018",
+    "hash": "819ab214bbc16b1145bcee3abf5e410c41017580a5779cce5f2acac0d1a9eed7"
+  },
+  {
+    "id": 368,
+    "user": "bob",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "819ab214bbc16b1145bcee3abf5e410c41017580a5779cce5f2acac0d1a9eed7",
+    "hash": "fe13a20f6897e280e35f9fb8faeaf9ec834e53cc5016a2675ec01cd4aabccdcd"
+  },
+  {
+    "id": 369,
+    "user": "bob",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "fe13a20f6897e280e35f9fb8faeaf9ec834e53cc5016a2675ec01cd4aabccdcd",
+    "hash": "21842705591a501a082240a761dbfff7460933d55cfa63f848deca2d59f15e89"
+  },
+  {
+    "id": 384,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "21842705591a501a082240a761dbfff7460933d55cfa63f848deca2d59f15e89",
+    "hash": "9f15aba478d9493b626b62de7a611d89ed29f215f12bade1f54caeeff539ba8e"
+  },
+  {
+    "id": 385,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9f15aba478d9493b626b62de7a611d89ed29f215f12bade1f54caeeff539ba8e",
+    "hash": "1bdbcd83b8872ab9f93a3457cf10572e6b9e82d12ebe11eb2248f79a6ae18074"
+  },
+  {
+    "id": 386,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "1bdbcd83b8872ab9f93a3457cf10572e6b9e82d12ebe11eb2248f79a6ae18074",
+    "hash": "1383d46fef09cc86ab5fa14af57802286ea2d44c99a5534774cb3f0d6e7ccd4c"
+  },
+  {
+    "id": 387,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "1383d46fef09cc86ab5fa14af57802286ea2d44c99a5534774cb3f0d6e7ccd4c",
+    "hash": "749a2797bd040342bf8b923982262cff700880b544d9b9b89db3ddbf41772b62"
+  },
+  {
+    "id": 388,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "749a2797bd040342bf8b923982262cff700880b544d9b9b89db3ddbf41772b62",
+    "hash": "572b655b669cad0bb31a90ebe8d78b2927ba7ec2669e9ce9951545ef1e703275"
+  },
+  {
+    "id": 389,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "572b655b669cad0bb31a90ebe8d78b2927ba7ec2669e9ce9951545ef1e703275",
+    "hash": "43cb49b251f39ffbeab61f52b9ce0f41cd2776b9c2fd4bdd49e1bbe26cf83cd1"
+  },
+  {
+    "id": 412,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "43cb49b251f39ffbeab61f52b9ce0f41cd2776b9c2fd4bdd49e1bbe26cf83cd1",
+    "hash": "d4d9fbc406405f243e15cd008ab6ca05bbc4b07957264734b0da8fc2d29faadd"
+  },
+  {
+    "id": 413,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d4d9fbc406405f243e15cd008ab6ca05bbc4b07957264734b0da8fc2d29faadd",
+    "hash": "5de5f4ecab9e38cc2228d0274555abb1b64d38f899e5b1577dab572d2beadd7d"
+  },
+  {
+    "id": 414,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5de5f4ecab9e38cc2228d0274555abb1b64d38f899e5b1577dab572d2beadd7d",
+    "hash": "65e7f1073d131f3f5cb1fd464b75638ceb6595e4609c31fbd61a5cf536306225"
+  },
+  {
+    "id": 415,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "65e7f1073d131f3f5cb1fd464b75638ceb6595e4609c31fbd61a5cf536306225",
+    "hash": "936d1dfcc405bd9817495b3652e241f20846ef4572a335b2904df6436d4a40cd"
+  },
+  {
+    "id": 416,
+    "user": "bob",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "936d1dfcc405bd9817495b3652e241f20846ef4572a335b2904df6436d4a40cd",
+    "hash": "d14e2e76c1b099236cd0d3717c3638510a7895068d7ec79f4ab4e52903594a47"
+  },
+  {
+    "id": 417,
+    "user": "bob",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d14e2e76c1b099236cd0d3717c3638510a7895068d7ec79f4ab4e52903594a47",
+    "hash": "430ac2c329cfe1dbbfabf64085dcc936558533d095e0a48ed67627c8ad4fe84a"
+  },
+  {
+    "id": 480,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "430ac2c329cfe1dbbfabf64085dcc936558533d095e0a48ed67627c8ad4fe84a",
+    "hash": "8af600ddb4b889425b241c68fd9e248abd375c225a1cefcbcb5d79652374bb7b"
+  },
+  {
+    "id": 481,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8af600ddb4b889425b241c68fd9e248abd375c225a1cefcbcb5d79652374bb7b",
+    "hash": "9a8d3e26bee1c31e7f7dcaeaa3526820ffc7ddbf2d752fcd2df9ea1afb366717"
+  },
+  {
+    "id": 482,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9a8d3e26bee1c31e7f7dcaeaa3526820ffc7ddbf2d752fcd2df9ea1afb366717",
+    "hash": "db7bf7ad7f21df2a0b4d9a95e94c939e2859e62d0077f605b72f3d3aee16a8d3"
+  },
+  {
+    "id": 508,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "db7bf7ad7f21df2a0b4d9a95e94c939e2859e62d0077f605b72f3d3aee16a8d3",
+    "hash": "4c580fc600534d984b72efb9136fc165f76e2d87714d693ec00a4e226e135e93"
+  },
+  {
+    "id": 509,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4c580fc600534d984b72efb9136fc165f76e2d87714d693ec00a4e226e135e93",
+    "hash": "7bfcfc579c9b562d266e5e3fcd9ba4e9fecd7b7592d5c540a7cf841d7b29f91d"
+  },
+  {
+    "id": 510,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7bfcfc579c9b562d266e5e3fcd9ba4e9fecd7b7592d5c540a7cf841d7b29f91d",
+    "hash": "9d5cff1dfefe032f67c43c2e2366a75524b52c0ae47c516cf93ff22634aba4fb"
+  },
+  {
+    "id": 516,
+    "user": "carol",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9d5cff1dfefe032f67c43c2e2366a75524b52c0ae47c516cf93ff22634aba4fb",
+    "hash": "41d347fa502cb67743010dcd89b17c68246998804124aa1761fd8f0da02bf62f"
+  },
+  {
+    "id": 517,
+    "user": "carol",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "41d347fa502cb67743010dcd89b17c68246998804124aa1761fd8f0da02bf62f",
+    "hash": "e270a4ceea3500b8358dfe4fc81924aa8e093dd8ab73c3745d655f310f572e6a"
+  },
+  {
+    "id": 522,
+    "user": "eve",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e270a4ceea3500b8358dfe4fc81924aa8e093dd8ab73c3745d655f310f572e6a",
+    "hash": "7389780d0a53d93a8ae4849c19d4f4f13f4d4afb119a6d7413176b0a466fe26d"
+  },
+  {
+    "id": 528,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7389780d0a53d93a8ae4849c19d4f4f13f4d4afb119a6d7413176b0a466fe26d",
+    "hash": "7000f618cebe3adf62b83144b90ff293b4057695a020e8e793863f7a00622235"
+  },
+  {
+    "id": 529,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7000f618cebe3adf62b83144b90ff293b4057695a020e8e793863f7a00622235",
+    "hash": "4704a657f1189d2b39af4ac7a5a699f9a11d39c5e793177d2a6ff87207dd9e7a"
+  },
+  {
+    "id": 530,
+    "user": "wizard",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4704a657f1189d2b39af4ac7a5a699f9a11d39c5e793177d2a6ff87207dd9e7a",
+    "hash": "eb00fc0f3bafa3609c81703b923da7d9f9e4fa7e1f77fe0bab60b9a694e55bdb"
+  },
+  {
+    "id": 556,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "eb00fc0f3bafa3609c81703b923da7d9f9e4fa7e1f77fe0bab60b9a694e55bdb",
+    "hash": "66500381e2e30eb9ea180c55d77ef38275cb571c18d6bf7c79bb9225a66fd126"
+  },
+  {
+    "id": 557,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "66500381e2e30eb9ea180c55d77ef38275cb571c18d6bf7c79bb9225a66fd126",
+    "hash": "582910948b6b06c9aa072e790f022908a7b6ba2a8f425bc3953719671c2a5cf7"
+  },
+  {
+    "id": 558,
+    "user": "alice",
+    "target": null,
+    "mode": "arbiter",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "582910948b6b06c9aa072e790f022908a7b6ba2a8f425bc3953719671c2a5cf7",
+    "hash": "482f03eef3ba090cbe7b7826ffdded694ebe4d5b255f466a678a04182189c5c4"
+  },
+  {
+    "id": 0,
+    "user": "wizard",
+    "target": "fireball",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "482f03eef3ba090cbe7b7826ffdded694ebe4d5b255f466a678a04182189c5c4",
+    "hash": "2365e2b85c74e828839efa12b6de90fea0cbf53c34980b59ab36b55dd8b948d0"
+  },
+  {
+    "id": 1,
+    "user": "wizard",
+    "target": "fireball",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "2365e2b85c74e828839efa12b6de90fea0cbf53c34980b59ab36b55dd8b948d0",
+    "hash": "71b4ddc5f636e28b4b7b93ba3e83a379af8ce6e62bbfa78cd5433608038d5a41"
+  },
+  {
+    "id": 2,
+    "user": "wizard",
+    "target": "fireball",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "71b4ddc5f636e28b4b7b93ba3e83a379af8ce6e62bbfa78cd5433608038d5a41",
+    "hash": "7ccd06e15c5abc2f54e0063db079e54a6b6f8e105eba50d70a0bd83612229ce0"
+  },
+  {
+    "id": 3,
+    "user": "wizard",
+    "target": "cure wounds",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7ccd06e15c5abc2f54e0063db079e54a6b6f8e105eba50d70a0bd83612229ce0",
+    "hash": "da825c026083348104e97369472f0c9ab5c120f3e969432248492ac53b6acc4e"
+  },
+  {
+    "id": 4,
+    "user": "wizard",
+    "target": "cure wounds",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "da825c026083348104e97369472f0c9ab5c120f3e969432248492ac53b6acc4e",
+    "hash": "66b5d063c500f6469bb4e79b7185b728cfa16517f39064679245463da458edf4"
+  },
+  {
+    "id": 5,
+    "user": "wizard",
+    "target": "cure wounds",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "66b5d063c500f6469bb4e79b7185b728cfa16517f39064679245463da458edf4",
+    "hash": "0ddd2048f2b6ebd32a4cc41efcaf3ff1a8ff780c9b3cda626fff353da523622b"
+  },
+  {
+    "id": 6,
+    "user": "wizard",
+    "target": "mending",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "0ddd2048f2b6ebd32a4cc41efcaf3ff1a8ff780c9b3cda626fff353da523622b",
+    "hash": "e1c831c6f99d8a76a6971ceb9b8c19bd33c46d8f1a6cb977c981df7ea31d00fb"
+  },
+  {
+    "id": 7,
+    "user": "wizard",
+    "target": "mending",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "e1c831c6f99d8a76a6971ceb9b8c19bd33c46d8f1a6cb977c981df7ea31d00fb",
+    "hash": "4b0424755b1c629667219c800d1d094e4358eef6c4033cc874a7437911b36f98"
+  },
+  {
+    "id": 8,
+    "user": "wizard",
+    "target": "mending",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "4b0424755b1c629667219c800d1d094e4358eef6c4033cc874a7437911b36f98",
+    "hash": "79127a91047b3799416fa02b561208c8528b82a91dd12d2d546fe171e290b419"
+  },
+  {
+    "id": 9,
+    "user": "wizard",
+    "target": "conjure animals",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "79127a91047b3799416fa02b561208c8528b82a91dd12d2d546fe171e290b419",
+    "hash": "6989f5c58fa00674582e5c95a688a2a3209fe447e6c8836c9549577f7a195ef6"
+  },
+  {
+    "id": 10,
+    "user": "wizard",
+    "target": "conjure animals",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6989f5c58fa00674582e5c95a688a2a3209fe447e6c8836c9549577f7a195ef6",
+    "hash": "72a7bdc7e116d61095106f039cf1ffa68f2ff5b129b07e66d27b6b3527a747fd"
+  },
+  {
+    "id": 11,
+    "user": "wizard",
+    "target": "conjure animals",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "72a7bdc7e116d61095106f039cf1ffa68f2ff5b129b07e66d27b6b3527a747fd",
+    "hash": "48d83df3eec9bf91f6d1141f5d8b0f86ddca8fb79215f8c91575e5bf4e4365c3"
+  },
+  {
+    "id": 12,
+    "user": "sorcerer",
+    "target": "fireball",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "48d83df3eec9bf91f6d1141f5d8b0f86ddca8fb79215f8c91575e5bf4e4365c3",
+    "hash": "259675fce1939b63b5c95e00efa5903a94bf3b50b9670d63ae7f9d84934b4846"
+  },
+  {
+    "id": 13,
+    "user": "sorcerer",
+    "target": "fireball",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "259675fce1939b63b5c95e00efa5903a94bf3b50b9670d63ae7f9d84934b4846",
+    "hash": "98c59561cbabfbb42498634009400c296d5235f5efe5c88f0df5410348a56bb4"
+  },
+  {
+    "id": 14,
+    "user": "sorcerer",
+    "target": "fireball",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "98c59561cbabfbb42498634009400c296d5235f5efe5c88f0df5410348a56bb4",
+    "hash": "919771ebc419df17b91f954cdf2f6e1355612b1b4ca82eccae1c91b367bc155b"
+  },
+  {
+    "id": 15,
+    "user": "sorcerer",
+    "target": "cure wounds",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "919771ebc419df17b91f954cdf2f6e1355612b1b4ca82eccae1c91b367bc155b",
+    "hash": "42fcff8fa4a3e574c83d9135f87130f975329b7f04508f0c37de1f09ca99ee42"
+  },
+  {
+    "id": 16,
+    "user": "sorcerer",
+    "target": "cure wounds",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "42fcff8fa4a3e574c83d9135f87130f975329b7f04508f0c37de1f09ca99ee42",
+    "hash": "190dffd4d36e160f24b2f156258c89a253c600ac5866c19b48ab3023056b5bb9"
+  },
+  {
+    "id": 17,
+    "user": "sorcerer",
+    "target": "cure wounds",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "190dffd4d36e160f24b2f156258c89a253c600ac5866c19b48ab3023056b5bb9",
+    "hash": "9b408b4e44725724f2f4f718a3543de52d1cafff6159e83533791d1c0b190e72"
+  },
+  {
+    "id": 84,
+    "user": "alice",
+    "target": "contract",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "9b408b4e44725724f2f4f718a3543de52d1cafff6159e83533791d1c0b190e72",
+    "hash": "db6afc7c4ccb5168d454976b9d4ca692915f91f1c095867899408038d54a6442"
+  },
+  {
+    "id": 85,
+    "user": "alice",
+    "target": "contract",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "db6afc7c4ccb5168d454976b9d4ca692915f91f1c095867899408038d54a6442",
+    "hash": "fc7ec763bbe86575a01a39f52c1e9f547120203c6e4980ca05bf121ffa6f7d3a"
+  },
+  {
+    "id": 86,
+    "user": "alice",
+    "target": "contract",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "fc7ec763bbe86575a01a39f52c1e9f547120203c6e4980ca05bf121ffa6f7d3a",
+    "hash": "3df07f00c5d2db43a8085942cb11fba3c7c168acee3053718841f8ff99420c5d"
+  },
+  {
+    "id": 87,
+    "user": "alice",
+    "target": "payroll",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3df07f00c5d2db43a8085942cb11fba3c7c168acee3053718841f8ff99420c5d",
+    "hash": "83391958986443ffd12cc99967fb994c0284a1374c3c9b7870915a22479d52c0"
+  },
+  {
+    "id": 88,
+    "user": "alice",
+    "target": "payroll",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "83391958986443ffd12cc99967fb994c0284a1374c3c9b7870915a22479d52c0",
+    "hash": "a1e2ac062bfa4813993002d34842ff8949429db0494b1d045662fa29bb25e484"
+  },
+  {
+    "id": 89,
+    "user": "alice",
+    "target": "payroll",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a1e2ac062bfa4813993002d34842ff8949429db0494b1d045662fa29bb25e484",
+    "hash": "d6e0b990384ba2d636cc0a1e7ab079572ec62c3f22dc945857126762aa012be4"
+  },
+  {
+    "id": 90,
+    "user": "alice",
+    "target": "public tender",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "d6e0b990384ba2d636cc0a1e7ab079572ec62c3f22dc945857126762aa012be4",
+    "hash": "0a47e183b371b4439eb201178c28b1b2b99b5d56bd01d97dc86ce39a170090d0"
+  },
+  {
+    "id": 91,
+    "user": "alice",
+    "target": "public tender",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "0a47e183b371b4439eb201178c28b1b2b99b5d56bd01d97dc86ce39a170090d0",
+    "hash": "f058f5bcf723db52d927752b2d0545b86049fab2372e835e1c8e2122243a5ba0"
+  },
+  {
+    "id": 92,
+    "user": "alice",
+    "target": "public tender",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "f058f5bcf723db52d927752b2d0545b86049fab2372e835e1c8e2122243a5ba0",
+    "hash": "4888b0f3f2b27b63035ca6b9043ba9c811bbb22adf96b6d8a4784e2f291bd8d8"
+  },
+  {
+    "id": 93,
+    "user": "alice",
+    "target": "vendor invoice",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4888b0f3f2b27b63035ca6b9043ba9c811bbb22adf96b6d8a4784e2f291bd8d8",
+    "hash": "37ca36c6fac3b464d77bad2ca4f4a4931dc58c4eaaf336679bb07c5e721ccf3e"
+  },
+  {
+    "id": 94,
+    "user": "alice",
+    "target": "vendor invoice",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "37ca36c6fac3b464d77bad2ca4f4a4931dc58c4eaaf336679bb07c5e721ccf3e",
+    "hash": "08ee20f5970e48e88b72271a665ba4d022daebb0a1cc3153252f6ffc2df8e104"
+  },
+  {
+    "id": 95,
+    "user": "alice",
+    "target": "vendor invoice",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "08ee20f5970e48e88b72271a665ba4d022daebb0a1cc3153252f6ffc2df8e104",
+    "hash": "2bb79e4c0ad4b330e9c3d82fa1f6d83b69e5a867ac1fac00f099a78934e5114c"
+  },
+  {
+    "id": 96,
+    "user": "bob",
+    "target": "contract",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2bb79e4c0ad4b330e9c3d82fa1f6d83b69e5a867ac1fac00f099a78934e5114c",
+    "hash": "5a84948ac11391f6b44b62097a6c79c50a578181cc5a05d08bb56c0d5ea51e3e"
+  },
+  {
+    "id": 97,
+    "user": "bob",
+    "target": "contract",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5a84948ac11391f6b44b62097a6c79c50a578181cc5a05d08bb56c0d5ea51e3e",
+    "hash": "08b2705f57db29fa31b938fbfccf7515a7cb64422a74550255b9ce0488688c94"
+  },
+  {
+    "id": 98,
+    "user": "bob",
+    "target": "contract",
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "08b2705f57db29fa31b938fbfccf7515a7cb64422a74550255b9ce0488688c94",
+    "hash": "e7f22a180efc8718afbf5fedfefad11bde656f9f9f08db032b17913cf6e1d85e"
+  },
+  {
+    "id": 99,
+    "user": "bob",
+    "target": "payroll",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "e7f22a180efc8718afbf5fedfefad11bde656f9f9f08db032b17913cf6e1d85e",
+    "hash": "062336f73f17746f83c7dbe8351532dfc55c63f9a67227d0c25c83cefb2c9fd5"
+  },
+  {
+    "id": 100,
+    "user": "bob",
+    "target": "payroll",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "062336f73f17746f83c7dbe8351532dfc55c63f9a67227d0c25c83cefb2c9fd5",
+    "hash": "81ef19b6ab1868c104a07c6a3290fcc7ff1eaecf2caaef11a3f56320cfda8b63"
+  },
+  {
+    "id": 101,
+    "user": "bob",
+    "target": "payroll",
+    "mode": "static",
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "81ef19b6ab1868c104a07c6a3290fcc7ff1eaecf2caaef11a3f56320cfda8b63",
+    "hash": "acfebf5ecf503aae763d44ead723058104af640d3b5d2ec1c8c7b83de807ce10"
+  },
+  {
+    "id": 144,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "acfebf5ecf503aae763d44ead723058104af640d3b5d2ec1c8c7b83de807ce10",
+    "hash": "45a2ed0711b480be6be259f65d46f384045ff2bfbc2660b9ac5361eadfcf6652"
+  },
+  {
+    "id": 145,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "45a2ed0711b480be6be259f65d46f384045ff2bfbc2660b9ac5361eadfcf6652",
+    "hash": "df9acb0b911a5e4115a73577a020eda6159abb25bc990a6069227e73ae314f92"
+  },
+  {
+    "id": 146,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "df9acb0b911a5e4115a73577a020eda6159abb25bc990a6069227e73ae314f92",
+    "hash": "7207203e63825ba83a447b8e8f7ce9cd058f1cf39bf8fa1b56b7aaa5ace1eca2"
+  },
+  {
+    "id": 147,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7207203e63825ba83a447b8e8f7ce9cd058f1cf39bf8fa1b56b7aaa5ace1eca2",
+    "hash": "73143fb1058667c2398a0216dc3525ef0351bc0fe875faf6ef65b43953a3faae"
+  },
+  {
+    "id": 148,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "73143fb1058667c2398a0216dc3525ef0351bc0fe875faf6ef65b43953a3faae",
+    "hash": "ba02d6adb5ae58134627dfbe21b13d1a3f441c3217de1eae57d330a248f81969"
+  },
+  {
+    "id": 149,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ba02d6adb5ae58134627dfbe21b13d1a3f441c3217de1eae57d330a248f81969",
+    "hash": "560c9ba2e481e8557e56405a34ba41d4e08741d8042d67926e11ccb760774edd"
+  },
+  {
+    "id": 172,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "560c9ba2e481e8557e56405a34ba41d4e08741d8042d67926e11ccb760774edd",
+    "hash": "504cada21732c5e605d8b04ebfefd76307bd33459554fc885c8910e20b739499"
+  },
+  {
+    "id": 173,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "504cada21732c5e605d8b04ebfefd76307bd33459554fc885c8910e20b739499",
+    "hash": "faeaee27bfe8f2337434a3bc897275c298e8a28c4a1f75ec938d0b4bc5f7efe3"
+  },
+  {
+    "id": 174,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "faeaee27bfe8f2337434a3bc897275c298e8a28c4a1f75ec938d0b4bc5f7efe3",
+    "hash": "18867ebfea202036f0244555e835df6bfa5b9fcc5204b4ab0e89d93a6fd37536"
+  },
+  {
+    "id": 175,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "18867ebfea202036f0244555e835df6bfa5b9fcc5204b4ab0e89d93a6fd37536",
+    "hash": "7f531d8c544b1b79b754cdaef4273280ee4ce76541ec443a055fd74d55ebc5e6"
+  },
+  {
+    "id": 176,
+    "user": "bob",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7f531d8c544b1b79b754cdaef4273280ee4ce76541ec443a055fd74d55ebc5e6",
+    "hash": "922aaa906112a4096d6c82ceb689adb754821bc8c2aed61fec03f08506e9c3d8"
+  },
+  {
+    "id": 177,
+    "user": "bob",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "922aaa906112a4096d6c82ceb689adb754821bc8c2aed61fec03f08506e9c3d8",
+    "hash": "277276752907c207e62d88e87c4ce2fe52ac59badc92e06113c2d3f9c5ad9a81"
+  },
+  {
+    "id": 336,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "277276752907c207e62d88e87c4ce2fe52ac59badc92e06113c2d3f9c5ad9a81",
+    "hash": "c527872f77677940ca1ee538ae44bb44eba367fc44dc9deb9829f90be83afdf9"
+  },
+  {
+    "id": 337,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c527872f77677940ca1ee538ae44bb44eba367fc44dc9deb9829f90be83afdf9",
+    "hash": "187a201c39769683a19a3426db2b63f57399269a743e8d010e2d2dd96e042388"
+  },
+  {
+    "id": 338,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "187a201c39769683a19a3426db2b63f57399269a743e8d010e2d2dd96e042388",
+    "hash": "460aeee73a811df071a021cd36e7654f6e214576b641e7c8bf574b05f66e2cbe"
+  },
+  {
+    "id": 339,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "460aeee73a811df071a021cd36e7654f6e214576b641e7c8bf574b05f66e2cbe",
+    "hash": "617ae666149499bcfab72f4e6ed3b1c6862ee017acce2157f72669aedf16d689"
+  },
+  {
+    "id": 340,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "617ae666149499bcfab72f4e6ed3b1c6862ee017acce2157f72669aedf16d689",
+    "hash": "0849d8366d36c161cbb4e581e4c4f8c5b06d58f4988d5d113929307468c2370f"
+  },
+  {
+    "id": 341,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0849d8366d36c161cbb4e581e4c4f8c5b06d58f4988d5d113929307468c2370f",
+    "hash": "1b55eddf250d58a0581b8e091828125a43b29b342f72dae9bff2125b032a09db"
+  },
+  {
+    "id": 364,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "1b55eddf250d58a0581b8e091828125a43b29b342f72dae9bff2125b032a09db",
+    "hash": "8e40a0df6ff19e91b6330f516e54760cbcb01adc50ba26c84e6fdb0cab7bb00f"
+  },
+  {
+    "id": 365,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8e40a0df6ff19e91b6330f516e54760cbcb01adc50ba26c84e6fdb0cab7bb00f",
+    "hash": "d10a3e7acce86a227a0f5a776009f1f0acaee5d60aa95e731daafd4dc45426ca"
+  },
+  {
+    "id": 366,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d10a3e7acce86a227a0f5a776009f1f0acaee5d60aa95e731daafd4dc45426ca",
+    "hash": "8ac72ed4da85ec92bbf061a6241c871cb5409d68b878ef870b6f83c27cc08727"
+  },
+  {
+    "id": 367,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8ac72ed4da85ec92bbf061a6241c871cb5409d68b878ef870b6f83c27cc08727",
+    "hash": "969790c1aa659aaacd1ef0e1c0f7abdba64502ee626ef168ad2e32d8192759e4"
+  },
+  {
+    "id": 368,
+    "user": "bob",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "969790c1aa659aaacd1ef0e1c0f7abdba64502ee626ef168ad2e32d8192759e4",
+    "hash": "798f99d0275e6c1809f5c89097640d7b66f2701450993f74e268992508b11f93"
+  },
+  {
+    "id": 369,
+    "user": "bob",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "798f99d0275e6c1809f5c89097640d7b66f2701450993f74e268992508b11f93",
+    "hash": "d2b0ed6a694abdb7d7d28aa0032374cc7bd3f2f6864681c95de8e61e88a5fbf7"
+  },
+  {
+    "id": 384,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d2b0ed6a694abdb7d7d28aa0032374cc7bd3f2f6864681c95de8e61e88a5fbf7",
+    "hash": "0443c4e6c6131c6e9c3ef7a2054428ad1e9e9b6ec587457f0935ee42d49a1106"
+  },
+  {
+    "id": 385,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0443c4e6c6131c6e9c3ef7a2054428ad1e9e9b6ec587457f0935ee42d49a1106",
+    "hash": "3331d8363abb96aa7da63bffaa351d139596a8841edf659f30e33fe42e2103b2"
+  },
+  {
+    "id": 386,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3331d8363abb96aa7da63bffaa351d139596a8841edf659f30e33fe42e2103b2",
+    "hash": "9f6120e1f68a031283bff4307aa69ec2d42b6cc11319fc4bbe155d595516a734"
+  },
+  {
+    "id": 387,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9f6120e1f68a031283bff4307aa69ec2d42b6cc11319fc4bbe155d595516a734",
+    "hash": "9b2b7661cc49e41f899d45975c4b0b88d11f814267b1e61989912b1b89a826bc"
+  },
+  {
+    "id": 388,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9b2b7661cc49e41f899d45975c4b0b88d11f814267b1e61989912b1b89a826bc",
+    "hash": "3629d62c9c6121734c00565738ea382ada6df9eab46fd8130368405e773f5f73"
+  },
+  {
+    "id": 389,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3629d62c9c6121734c00565738ea382ada6df9eab46fd8130368405e773f5f73",
+    "hash": "e4e002c0fd83a0a3a387fcb5281aaba8239c09648c141a1716d301225e52315f"
+  },
+  {
+    "id": 412,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e4e002c0fd83a0a3a387fcb5281aaba8239c09648c141a1716d301225e52315f",
+    "hash": "b47f685b50cf3d0f69d8bb2e29cdb1167f331e1f312829343a4dff00601728ce"
+  },
+  {
+    "id": 413,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b47f685b50cf3d0f69d8bb2e29cdb1167f331e1f312829343a4dff00601728ce",
+    "hash": "c6cb809ced6e18bc7a4d9497f1214eeea85641c3139090e72b595daa3e4702d0"
+  },
+  {
+    "id": 414,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c6cb809ced6e18bc7a4d9497f1214eeea85641c3139090e72b595daa3e4702d0",
+    "hash": "6211bda170e8191e83a7491365bebb851ae5352b5d7e1a2b85c07401ad0aae0e"
+  },
+  {
+    "id": 415,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6211bda170e8191e83a7491365bebb851ae5352b5d7e1a2b85c07401ad0aae0e",
+    "hash": "a710b651d2c2397039f465369544516a8d01400841e7ff21ddbc388a76e40342"
+  },
+  {
+    "id": 416,
+    "user": "bob",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a710b651d2c2397039f465369544516a8d01400841e7ff21ddbc388a76e40342",
+    "hash": "30c393cc583fa3e09f9b1a74364d9b9375304b43365951d873b7402bad0cceb5"
+  },
+  {
+    "id": 417,
+    "user": "bob",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "30c393cc583fa3e09f9b1a74364d9b9375304b43365951d873b7402bad0cceb5",
+    "hash": "dc82c3f838ddd3441dd67fb064460ca05774d18a6d5b2db84cec5d7fcb8de77e"
+  },
+  {
+    "id": 480,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "dc82c3f838ddd3441dd67fb064460ca05774d18a6d5b2db84cec5d7fcb8de77e",
+    "hash": "43cf895abf474773de4f9af0c50e104ddefc61b8660089dae8b74107dbdcebdd"
+  },
+  {
+    "id": 481,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "43cf895abf474773de4f9af0c50e104ddefc61b8660089dae8b74107dbdcebdd",
+    "hash": "249a0723905d389407f3519c54b6b8a803e4eb404a257159fb4c7ef267d90edc"
+  },
+  {
+    "id": 482,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "249a0723905d389407f3519c54b6b8a803e4eb404a257159fb4c7ef267d90edc",
+    "hash": "7dde06a490e88d94af33ab7ad14ab42e67450630806114f1c6283fab0703269b"
+  },
+  {
+    "id": 508,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7dde06a490e88d94af33ab7ad14ab42e67450630806114f1c6283fab0703269b",
+    "hash": "de3177d9ad8e1a777dccb45b67cdf55c046bd6ada0b0dabca854ddec7197b732"
+  },
+  {
+    "id": 509,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "de3177d9ad8e1a777dccb45b67cdf55c046bd6ada0b0dabca854ddec7197b732",
+    "hash": "67b8f83efce3db19409bfc6f7bcc7cdf3ff429ad5ece410bcc461200953812af"
+  },
+  {
+    "id": 510,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "67b8f83efce3db19409bfc6f7bcc7cdf3ff429ad5ece410bcc461200953812af",
+    "hash": "292a20ebbc8245381980bcd5931a92c7750441ea6245047f55c8ae26645905d1"
+  },
+  {
+    "id": 516,
+    "user": "carol",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "292a20ebbc8245381980bcd5931a92c7750441ea6245047f55c8ae26645905d1",
+    "hash": "6b72ae4d20ac04a95e10fdf7332a5072cbef7d8fea1442832452cc1d12f20ab5"
+  },
+  {
+    "id": 517,
+    "user": "carol",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6b72ae4d20ac04a95e10fdf7332a5072cbef7d8fea1442832452cc1d12f20ab5",
+    "hash": "b9d96f055c441a3c3d24b7f26ca29037721502148512e7d2614824e93afe9ef7"
+  },
+  {
+    "id": 522,
+    "user": "eve",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b9d96f055c441a3c3d24b7f26ca29037721502148512e7d2614824e93afe9ef7",
+    "hash": "e0dc06f5e951a9da7a1eef642196078252cf07c1ebfd27eee9db4cabae2872a1"
+  },
+  {
+    "id": 528,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e0dc06f5e951a9da7a1eef642196078252cf07c1ebfd27eee9db4cabae2872a1",
+    "hash": "a38670b37dc4bcf1334d0c5f57cd43a2d767cabb246199320fa21992df5ddd0f"
+  },
+  {
+    "id": 529,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a38670b37dc4bcf1334d0c5f57cd43a2d767cabb246199320fa21992df5ddd0f",
+    "hash": "eb3cbb9260cb5fe404c1ce915736896326cc2a2ca1b1a8829c23555c099348a3"
+  },
+  {
+    "id": 530,
+    "user": "wizard",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "eb3cbb9260cb5fe404c1ce915736896326cc2a2ca1b1a8829c23555c099348a3",
+    "hash": "2f64bc8e16005f99bfa5a04b0e8bfc84b298f0fccbcc28a84149c5fa18d65540"
+  },
+  {
+    "id": 556,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2f64bc8e16005f99bfa5a04b0e8bfc84b298f0fccbcc28a84149c5fa18d65540",
+    "hash": "dec2eab59398fb92fa400864f7b23faec5bd53c75cab2704ac9daa5dbe6ba1e0"
+  },
+  {
+    "id": 557,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "dec2eab59398fb92fa400864f7b23faec5bd53c75cab2704ac9daa5dbe6ba1e0",
+    "hash": "6dc3452b80fd24c2874ad014e7cf6ced66b6548b0f2606453de40ad22029b0a2"
+  },
+  {
+    "id": 558,
+    "user": "alice",
+    "target": null,
+    "mode": "static",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6dc3452b80fd24c2874ad014e7cf6ced66b6548b0f2606453de40ad22029b0a2",
+    "hash": "333b6d34ad6ae2b0916881cb419e666861efd5c5bc49d208cd6cc09722d80de1"
+  },
+  {
+    "id": 0,
+    "user": "wizard",
+    "target": "fireball",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "333b6d34ad6ae2b0916881cb419e666861efd5c5bc49d208cd6cc09722d80de1",
+    "hash": "ecd9ca6f3341ef6277963b7594c590bcb92ebd2f05a9b421aecc8e278136a731"
+  },
+  {
+    "id": 1,
+    "user": "wizard",
+    "target": "fireball",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ecd9ca6f3341ef6277963b7594c590bcb92ebd2f05a9b421aecc8e278136a731",
+    "hash": "a0d599b481d6b62da8731a87aab1090d6ddad4bf3498b3d3b1ee177a6b91dc11"
+  },
+  {
+    "id": 2,
+    "user": "wizard",
+    "target": "fireball",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a0d599b481d6b62da8731a87aab1090d6ddad4bf3498b3d3b1ee177a6b91dc11",
+    "hash": "6d96fc744029ccd74a547deb74bccf23d7d16d570f4982df5da702e3a7d60ff0"
+  },
+  {
+    "id": 3,
+    "user": "wizard",
+    "target": "cure wounds",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6d96fc744029ccd74a547deb74bccf23d7d16d570f4982df5da702e3a7d60ff0",
+    "hash": "29aae21abff63968a6d25bbf3c9abffa66a32b0f94eee3cd646b0f8c30b20809"
+  },
+  {
+    "id": 4,
+    "user": "wizard",
+    "target": "cure wounds",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "29aae21abff63968a6d25bbf3c9abffa66a32b0f94eee3cd646b0f8c30b20809",
+    "hash": "b8d3a9d759fb678d4cd63695ccf713808d1093736641a86a1438575d5f328e65"
+  },
+  {
+    "id": 5,
+    "user": "wizard",
+    "target": "cure wounds",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b8d3a9d759fb678d4cd63695ccf713808d1093736641a86a1438575d5f328e65",
+    "hash": "07e0557bee688560d3c4f1e01d6949e72cde286ea467da7a5bdb79a2de771f33"
+  },
+  {
+    "id": 6,
+    "user": "wizard",
+    "target": "mending",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "07e0557bee688560d3c4f1e01d6949e72cde286ea467da7a5bdb79a2de771f33",
+    "hash": "db9b0373af9ee54dc2059c409feab018bcc4c65a828f1eb059dde34e823467e4"
+  },
+  {
+    "id": 7,
+    "user": "wizard",
+    "target": "mending",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "db9b0373af9ee54dc2059c409feab018bcc4c65a828f1eb059dde34e823467e4",
+    "hash": "80435de302300c14d4147556185fc92543e0a252acfe1a6de51259f5c6a5376c"
+  },
+  {
+    "id": 8,
+    "user": "wizard",
+    "target": "mending",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "80435de302300c14d4147556185fc92543e0a252acfe1a6de51259f5c6a5376c",
+    "hash": "83db0e36409da93d2157c77ccb0150c4b2126e5da152819a6ab064c5aafccc3c"
+  },
+  {
+    "id": 9,
+    "user": "wizard",
+    "target": "conjure animals",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "83db0e36409da93d2157c77ccb0150c4b2126e5da152819a6ab064c5aafccc3c",
+    "hash": "b617ee434a36493bffc66a39690cb9b9cf16fc8c2a0712c746120a40abb08c94"
+  },
+  {
+    "id": 10,
+    "user": "wizard",
+    "target": "conjure animals",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b617ee434a36493bffc66a39690cb9b9cf16fc8c2a0712c746120a40abb08c94",
+    "hash": "b9615b91aaa19fbb19ae2ae5e0c8aa93fe08f816e17d216ad66f7451e304aa4d"
+  },
+  {
+    "id": 11,
+    "user": "wizard",
+    "target": "conjure animals",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b9615b91aaa19fbb19ae2ae5e0c8aa93fe08f816e17d216ad66f7451e304aa4d",
+    "hash": "9b252bb1aa2bff7f8e5946d51d4437c6896f777ad61bf956403c9196bd9cd254"
+  },
+  {
+    "id": 12,
+    "user": "sorcerer",
+    "target": "fireball",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9b252bb1aa2bff7f8e5946d51d4437c6896f777ad61bf956403c9196bd9cd254",
+    "hash": "3a7a38fd3c6a842750ecb8f05e214240f38ed7533ae237e4e715d5e6735ec99b"
+  },
+  {
+    "id": 13,
+    "user": "sorcerer",
+    "target": "fireball",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3a7a38fd3c6a842750ecb8f05e214240f38ed7533ae237e4e715d5e6735ec99b",
+    "hash": "059dfdd2d58a901ca0e62c4debdfba5313f3938b7fa4cc9e303738fd5ec86aeb"
+  },
+  {
+    "id": 14,
+    "user": "sorcerer",
+    "target": "fireball",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "059dfdd2d58a901ca0e62c4debdfba5313f3938b7fa4cc9e303738fd5ec86aeb",
+    "hash": "a664468479cc1cc9d471404c0daaa1967a5234d1c66898355e6681c3ae525b2b"
+  },
+  {
+    "id": 15,
+    "user": "sorcerer",
+    "target": "cure wounds",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a664468479cc1cc9d471404c0daaa1967a5234d1c66898355e6681c3ae525b2b",
+    "hash": "7d0097f319b0d71533c42329c8e714d0b4bab5fdcd0ad6efae72637915601520"
+  },
+  {
+    "id": 16,
+    "user": "sorcerer",
+    "target": "cure wounds",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7d0097f319b0d71533c42329c8e714d0b4bab5fdcd0ad6efae72637915601520",
+    "hash": "e269011f589b9ff1576d7b18526d6c56a0851804bb622cb5443b576647b06af9"
+  },
+  {
+    "id": 17,
+    "user": "sorcerer",
+    "target": "cure wounds",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e269011f589b9ff1576d7b18526d6c56a0851804bb622cb5443b576647b06af9",
+    "hash": "901ece8251df4cdd2a33098000e429e451d56866aebad7d342eedc3a62a220f9"
+  },
+  {
+    "id": 84,
+    "user": "alice",
+    "target": "contract",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "901ece8251df4cdd2a33098000e429e451d56866aebad7d342eedc3a62a220f9",
+    "hash": "80c13f3e58a56613549cc0ed2042232aaf2839b170338e0a22cace65c5b75f0e"
+  },
+  {
+    "id": 85,
+    "user": "alice",
+    "target": "contract",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "80c13f3e58a56613549cc0ed2042232aaf2839b170338e0a22cace65c5b75f0e",
+    "hash": "aab3a46c662774a4fe3fc4e196da6aac3c0cdc7c406abecc4bb8d72044462350"
+  },
+  {
+    "id": 86,
+    "user": "alice",
+    "target": "contract",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "aab3a46c662774a4fe3fc4e196da6aac3c0cdc7c406abecc4bb8d72044462350",
+    "hash": "7f59d5c8c3101f96a4a36e9db6bfdeccde5ce25c92ab7be46c258220d4bfbc8e"
+  },
+  {
+    "id": 87,
+    "user": "alice",
+    "target": "payroll",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7f59d5c8c3101f96a4a36e9db6bfdeccde5ce25c92ab7be46c258220d4bfbc8e",
+    "hash": "8a90cd9f73a6712ea0f1c3b41563c9bedfc701f3336bed6a05190602cdf23b19"
+  },
+  {
+    "id": 88,
+    "user": "alice",
+    "target": "payroll",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8a90cd9f73a6712ea0f1c3b41563c9bedfc701f3336bed6a05190602cdf23b19",
+    "hash": "594558e61498c23a18abc67d20ca9ec736394a54a7b983730ddd23c985b6cba0"
+  },
+  {
+    "id": 89,
+    "user": "alice",
+    "target": "payroll",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "594558e61498c23a18abc67d20ca9ec736394a54a7b983730ddd23c985b6cba0",
+    "hash": "05793a1f22979186d555141b0ffc7de02073d09c5b83fec134973ebbae035844"
+  },
+  {
+    "id": 90,
+    "user": "alice",
+    "target": "public tender",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "05793a1f22979186d555141b0ffc7de02073d09c5b83fec134973ebbae035844",
+    "hash": "8ecc8c116bba6261346fba6e1462246e043bcdd5a4c1495a00cf4167ca851675"
+  },
+  {
+    "id": 91,
+    "user": "alice",
+    "target": "public tender",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8ecc8c116bba6261346fba6e1462246e043bcdd5a4c1495a00cf4167ca851675",
+    "hash": "d014150e68abe9edb0f481502f8d84547281ffa97bf94d8925d85c69d2539b32"
+  },
+  {
+    "id": 92,
+    "user": "alice",
+    "target": "public tender",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": true,
+    "reason": "denied",
+    "previous": "d014150e68abe9edb0f481502f8d84547281ffa97bf94d8925d85c69d2539b32",
+    "hash": "9c2fc4b2afd8d8782bfecdb89b213b8e22df2a431df11ef65c403251065333e4"
+  },
+  {
+    "id": 93,
+    "user": "alice",
+    "target": "vendor invoice",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9c2fc4b2afd8d8782bfecdb89b213b8e22df2a431df11ef65c403251065333e4",
+    "hash": "faa9a15d7cc7a37bf9d7db9a4fba852ea967d6b96c88306c12b964388284db9c"
+  },
+  {
+    "id": 94,
+    "user": "alice",
+    "target": "vendor invoice",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "faa9a15d7cc7a37bf9d7db9a4fba852ea967d6b96c88306c12b964388284db9c",
+    "hash": "94b35831621401c97acceac709ed5f64023f55571af29b48b9df8568568b017f"
+  },
+  {
+    "id": 95,
+    "user": "alice",
+    "target": "vendor invoice",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "94b35831621401c97acceac709ed5f64023f55571af29b48b9df8568568b017f",
+    "hash": "a583e790d6bc3cb3814cb1afabf064656545181dac4efe2c84b14639b041528d"
+  },
+  {
+    "id": 96,
+    "user": "bob",
+    "target": "contract",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a583e790d6bc3cb3814cb1afabf064656545181dac4efe2c84b14639b041528d",
+    "hash": "ec263c2d4f580e051dfbcc14cad3c4f3d167e7342c4471324936c9eb44a5477c"
+  },
+  {
+    "id": 97,
+    "user": "bob",
+    "target": "contract",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ec263c2d4f580e051dfbcc14cad3c4f3d167e7342c4471324936c9eb44a5477c",
+    "hash": "c16ddce58a927f661e4577912a6b71386ef665c3c7e2b5fce2906769e80a6b75"
+  },
+  {
+    "id": 98,
+    "user": "bob",
+    "target": "contract",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c16ddce58a927f661e4577912a6b71386ef665c3c7e2b5fce2906769e80a6b75",
+    "hash": "317a5e0adf878f5e0b63652b704ce7019b9356f7ee684e5ddf04d46f476ffffa"
+  },
+  {
+    "id": 99,
+    "user": "bob",
+    "target": "payroll",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "317a5e0adf878f5e0b63652b704ce7019b9356f7ee684e5ddf04d46f476ffffa",
+    "hash": "e35035cd9c3b5275a151240b0e11a5a1c5a2714ed048b0a3c343e1297fba7baa"
+  },
+  {
+    "id": 100,
+    "user": "bob",
+    "target": "payroll",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e35035cd9c3b5275a151240b0e11a5a1c5a2714ed048b0a3c343e1297fba7baa",
+    "hash": "8f78520b0c7ce6a06e7b61a6eddd55f5a98e9a7ed19056c8d856bb1dd90f8ba0"
+  },
+  {
+    "id": 101,
+    "user": "bob",
+    "target": "payroll",
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8f78520b0c7ce6a06e7b61a6eddd55f5a98e9a7ed19056c8d856bb1dd90f8ba0",
+    "hash": "9a26897d57525d12d6bc116f394c390900f3456145756ce6991a905c893ee0d4"
+  },
+  {
+    "id": 144,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9a26897d57525d12d6bc116f394c390900f3456145756ce6991a905c893ee0d4",
+    "hash": "0c5bf19106ea861793dc9e6f154093c933b3cbcfc6672b51ee757a3d4b3db7ab"
+  },
+  {
+    "id": 145,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0c5bf19106ea861793dc9e6f154093c933b3cbcfc6672b51ee757a3d4b3db7ab",
+    "hash": "0059ca46603db09effb4c9c205b8af25972da1bd57c8fc1543de90fecb1c89dd"
+  },
+  {
+    "id": 146,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0059ca46603db09effb4c9c205b8af25972da1bd57c8fc1543de90fecb1c89dd",
+    "hash": "bc3097cbc1719b71565e2641797a2d165611a3f818d87fd51703bfdbcd01a33c"
+  },
+  {
+    "id": 147,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "bc3097cbc1719b71565e2641797a2d165611a3f818d87fd51703bfdbcd01a33c",
+    "hash": "fe38b84b9d43b8e3c2c92c68922316407129546453935e82c7ae0828db83519b"
+  },
+  {
+    "id": 148,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "fe38b84b9d43b8e3c2c92c68922316407129546453935e82c7ae0828db83519b",
+    "hash": "48a510d1cf1478f401b42ab5fc36ca6e2991e7bc18fe674be031d1581316f637"
+  },
+  {
+    "id": 149,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "48a510d1cf1478f401b42ab5fc36ca6e2991e7bc18fe674be031d1581316f637",
+    "hash": "c299abdd5cac854718ea16566a12582936afd3bff8497e1eb7ab5e2df93b27fc"
+  },
+  {
+    "id": 172,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c299abdd5cac854718ea16566a12582936afd3bff8497e1eb7ab5e2df93b27fc",
+    "hash": "78a07c19a9713f98d74d81aff532ecb7abcd582ca9b2dbb84de1977b6091d7d7"
+  },
+  {
+    "id": 173,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "78a07c19a9713f98d74d81aff532ecb7abcd582ca9b2dbb84de1977b6091d7d7",
+    "hash": "960e12d7b0c6833127a6d90a030340615e5c2aa77c6bd1b1b754ba29e57b9b0f"
+  },
+  {
+    "id": 174,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "960e12d7b0c6833127a6d90a030340615e5c2aa77c6bd1b1b754ba29e57b9b0f",
+    "hash": "a9c06e866f192ba54dea2ba34358255a5b4157f12c966afc6ff59288994231a4"
+  },
+  {
+    "id": 175,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a9c06e866f192ba54dea2ba34358255a5b4157f12c966afc6ff59288994231a4",
+    "hash": "73389803cb8f796a101933d92621bdc041800274e6414445e5f2dfa0fe217fe6"
+  },
+  {
+    "id": 176,
+    "user": "bob",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "73389803cb8f796a101933d92621bdc041800274e6414445e5f2dfa0fe217fe6",
+    "hash": "a96ccabca2ccd676e7e72cda0ea02faca7dc9cc9ed64406f3d247d04304de11d"
+  },
+  {
+    "id": 177,
+    "user": "bob",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a96ccabca2ccd676e7e72cda0ea02faca7dc9cc9ed64406f3d247d04304de11d",
+    "hash": "c04133466824f8e7a6bf87e1c9698ba4a1ae0eda8243656338d29fbdc5bc09f4"
+  },
+  {
+    "id": 336,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c04133466824f8e7a6bf87e1c9698ba4a1ae0eda8243656338d29fbdc5bc09f4",
+    "hash": "a510a14ab8abcd88234f04f50456fe965df43f413304bf56512e982d6f9c41bf"
+  },
+  {
+    "id": 337,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a510a14ab8abcd88234f04f50456fe965df43f413304bf56512e982d6f9c41bf",
+    "hash": "f0a215563e3143dd331ff9d26e1d742e2e3c7fcc4cb09bc69431d31d7d5aad56"
+  },
+  {
+    "id": 338,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f0a215563e3143dd331ff9d26e1d742e2e3c7fcc4cb09bc69431d31d7d5aad56",
+    "hash": "27e23d187304a52f1b89a680b6d2d6921db922da6e0ba364ffd4bf33dceb35d7"
+  },
+  {
+    "id": 339,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "27e23d187304a52f1b89a680b6d2d6921db922da6e0ba364ffd4bf33dceb35d7",
+    "hash": "2db231696f2c4907f0022560d97dd7f7a9efc042f270227efa485e5c194ffbf9"
+  },
+  {
+    "id": 340,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2db231696f2c4907f0022560d97dd7f7a9efc042f270227efa485e5c194ffbf9",
+    "hash": "a5bb410f6f105ca22d8227af7306f0b704e8e6eef0772298ebc1dc8244087ece"
+  },
+  {
+    "id": 341,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a5bb410f6f105ca22d8227af7306f0b704e8e6eef0772298ebc1dc8244087ece",
+    "hash": "9c6f1d6c920a03e622eec318c39154adc30dfdc5b5434685f9a78785ae8f4533"
+  },
+  {
+    "id": 364,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9c6f1d6c920a03e622eec318c39154adc30dfdc5b5434685f9a78785ae8f4533",
+    "hash": "6a451552b00cde7057fcab1d299b7d6e88bd3d69de38e5b0d39511897688463c"
+  },
+  {
+    "id": 365,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6a451552b00cde7057fcab1d299b7d6e88bd3d69de38e5b0d39511897688463c",
+    "hash": "d7110c313352e8421e6ecbdef2bdd198fb64fa5500ecf3bb9e52fdae6faffa64"
+  },
+  {
+    "id": 366,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d7110c313352e8421e6ecbdef2bdd198fb64fa5500ecf3bb9e52fdae6faffa64",
+    "hash": "1a6af523669d942e784f7dcd9465b57845a61130261325255d838e121190d0d8"
+  },
+  {
+    "id": 367,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "1a6af523669d942e784f7dcd9465b57845a61130261325255d838e121190d0d8",
+    "hash": "45922aef33ddd2134a73a58287eba378b10f50c567f5acf178c9f6c0ab3100a0"
+  },
+  {
+    "id": 368,
+    "user": "bob",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "45922aef33ddd2134a73a58287eba378b10f50c567f5acf178c9f6c0ab3100a0",
+    "hash": "c05e685b821954044448cf1260baf5662691987d6993130088fc7e5fe2f16270"
+  },
+  {
+    "id": 369,
+    "user": "bob",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c05e685b821954044448cf1260baf5662691987d6993130088fc7e5fe2f16270",
+    "hash": "a61777bb36409b9b54ea48aee54beba14f54dfa8bd3a5a5779109524da1bd170"
+  },
+  {
+    "id": 384,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a61777bb36409b9b54ea48aee54beba14f54dfa8bd3a5a5779109524da1bd170",
+    "hash": "366f0955cf7f438b0cc38dbf75acb8bed672ac571ba51acb60378dc8e87f256f"
+  },
+  {
+    "id": 385,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "366f0955cf7f438b0cc38dbf75acb8bed672ac571ba51acb60378dc8e87f256f",
+    "hash": "785a74065104c44ff0a0c969c6a23fd21d65d8e3ea4b0f7af54e38e636ea79eb"
+  },
+  {
+    "id": 386,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "785a74065104c44ff0a0c969c6a23fd21d65d8e3ea4b0f7af54e38e636ea79eb",
+    "hash": "6cc35babed5c277f80aba45fe42128561304caa7cbf6cc3faab675b7222bf5b0"
+  },
+  {
+    "id": 387,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6cc35babed5c277f80aba45fe42128561304caa7cbf6cc3faab675b7222bf5b0",
+    "hash": "3935f20e1d2452407286600ad15fa19a8f64e9404c1aada79b627952b380a5ed"
+  },
+  {
+    "id": 388,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3935f20e1d2452407286600ad15fa19a8f64e9404c1aada79b627952b380a5ed",
+    "hash": "aa0d261ad77f307f22db0de759a3328846d3f2b55d2df840537a685363d5e5a9"
+  },
+  {
+    "id": 389,
+    "user": "sorcerer",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "aa0d261ad77f307f22db0de759a3328846d3f2b55d2df840537a685363d5e5a9",
+    "hash": "943c27005c769edf6fbc277da816e572b049ba317ee2db3e507dd10db95b45bb"
+  },
+  {
+    "id": 412,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "943c27005c769edf6fbc277da816e572b049ba317ee2db3e507dd10db95b45bb",
+    "hash": "aef29cd0b73fd35a0a360d901c5eb749693d591df71f60dce7fdba2391a78ae7"
+  },
+  {
+    "id": 413,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "aef29cd0b73fd35a0a360d901c5eb749693d591df71f60dce7fdba2391a78ae7",
+    "hash": "73a73abf0e7d614b3e7a1111755bb00247fbe5f574bcc83f85a6a8c08da34b0b"
+  },
+  {
+    "id": 414,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "73a73abf0e7d614b3e7a1111755bb00247fbe5f574bcc83f85a6a8c08da34b0b",
+    "hash": "b9e6d831208e5a8e0f5de6b8a1b14bc42d1a1499e0090b2fa656eb4c9c8a5c03"
+  },
+  {
+    "id": 415,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b9e6d831208e5a8e0f5de6b8a1b14bc42d1a1499e0090b2fa656eb4c9c8a5c03",
+    "hash": "28214f7dccaf340159319aad3aa5e01f0a06f2b807e305f41e5970bafa95d5c4"
+  },
+  {
+    "id": 416,
+    "user": "bob",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "28214f7dccaf340159319aad3aa5e01f0a06f2b807e305f41e5970bafa95d5c4",
+    "hash": "a129915bd1e65a3533b8f54f00c3aba9607d47613a0a5c4d37346d2ded4b89b5"
+  },
+  {
+    "id": 417,
+    "user": "bob",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a129915bd1e65a3533b8f54f00c3aba9607d47613a0a5c4d37346d2ded4b89b5",
+    "hash": "c39cbf378c2cdbc25714589ad52670bc02d666eeea2cd5dbc98b77d42cd412bc"
+  },
+  {
+    "id": 480,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c39cbf378c2cdbc25714589ad52670bc02d666eeea2cd5dbc98b77d42cd412bc",
+    "hash": "f0be201bd3df0420a3601e620b231da6f54786a8f2a09e7b9ec0dc09a36cd4c0"
+  },
+  {
+    "id": 481,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f0be201bd3df0420a3601e620b231da6f54786a8f2a09e7b9ec0dc09a36cd4c0",
+    "hash": "9829905de5b90b3545b4d8da602f52feb6cb3f8c852ea320e06cb8ae60889bea"
+  },
+  {
+    "id": 482,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9829905de5b90b3545b4d8da602f52feb6cb3f8c852ea320e06cb8ae60889bea",
+    "hash": "1ad41341e1d10dc275f7f81121cf140020531c193b10fcb1b1daf81d39bd4cc1"
+  },
+  {
+    "id": 508,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "1ad41341e1d10dc275f7f81121cf140020531c193b10fcb1b1daf81d39bd4cc1",
+    "hash": "a3b39cfc40202bbd6c8103a970b03d2c32e57161dae2c3294af2b501161e4530"
+  },
+  {
+    "id": 509,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a3b39cfc40202bbd6c8103a970b03d2c32e57161dae2c3294af2b501161e4530",
+    "hash": "2aa698320d09dffb32c6dc8a2426a6500c665e3ead3e09c02f6e6d99fdb884df"
+  },
+  {
+    "id": 510,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2aa698320d09dffb32c6dc8a2426a6500c665e3ead3e09c02f6e6d99fdb884df",
+    "hash": "4d735d48ee72bf558b4e64064760e62d5be20a898190ba31346867df0a41b513"
+  },
+  {
+    "id": 516,
+    "user": "carol",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4d735d48ee72bf558b4e64064760e62d5be20a898190ba31346867df0a41b513",
+    "hash": "95441ee0ba37e5ce05913662db21914d05daea124621c8044c9298f1c4b3e745"
+  },
+  {
+    "id": 517,
+    "user": "carol",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "95441ee0ba37e5ce05913662db21914d05daea124621c8044c9298f1c4b3e745",
+    "hash": "e00acd94061a676015e3424c9d8be17dbd99e8009b1cb380b706fa6a4b2ef4a1"
+  },
+  {
+    "id": 522,
+    "user": "eve",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e00acd94061a676015e3424c9d8be17dbd99e8009b1cb380b706fa6a4b2ef4a1",
+    "hash": "9277e4c415c6e20882b709914356bb9b5ba2045b85ddfdbc0db560bf55a9c112"
+  },
+  {
+    "id": 528,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9277e4c415c6e20882b709914356bb9b5ba2045b85ddfdbc0db560bf55a9c112",
+    "hash": "4e5349c32cbf7dfbd94d1e813f959ebe9c511adb18a397966ee50d1b396c5152"
+  },
+  {
+    "id": 529,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4e5349c32cbf7dfbd94d1e813f959ebe9c511adb18a397966ee50d1b396c5152",
+    "hash": "0be69822fbd1767a68b4b765bb2fbc4e7964e02ebdce18cbcff9eef9ef982d9d"
+  },
+  {
+    "id": 530,
+    "user": "wizard",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0be69822fbd1767a68b4b765bb2fbc4e7964e02ebdce18cbcff9eef9ef982d9d",
+    "hash": "5a5ab93b4e7a9280bc993107a26c9bd9725ecd162076bed6b80ea1118da765d9"
+  },
+  {
+    "id": 556,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5a5ab93b4e7a9280bc993107a26c9bd9725ecd162076bed6b80ea1118da765d9",
+    "hash": "73eee7f63996e1b18a63cd628271127c36d7bf7ed937b6cc6259dc0ab64ef625"
+  },
+  {
+    "id": 557,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "73eee7f63996e1b18a63cd628271127c36d7bf7ed937b6cc6259dc0ab64ef625",
+    "hash": "3141c5f6a762678fccd8b99811efc2d1c19973dc6f0c0311f6bfbb993016b070"
+  },
+  {
+    "id": 558,
+    "user": "alice",
+    "target": null,
+    "mode": "hybrid",
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3141c5f6a762678fccd8b99811efc2d1c19973dc6f0c0311f6bfbb993016b070",
+    "hash": "8d3b0aa956b9b70e306f062c71ee77787afc6c5aca07e1b1386f6da64dce1d51"
+  },
+  {
+    "id": 0,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "8d3b0aa956b9b70e306f062c71ee77787afc6c5aca07e1b1386f6da64dce1d51",
+    "hash": "bc41e7f8ea3ff95c20ccec282805c8da2e333a1e51018f5472b1e3896d1bd990"
+  },
+  {
+    "id": 1,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "bc41e7f8ea3ff95c20ccec282805c8da2e333a1e51018f5472b1e3896d1bd990",
+    "hash": "c73c22308b971c27a517759ebc6d47eb23230abad6d8efb8d9c64f99a957d1d7"
+  },
+  {
+    "id": 2,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "c73c22308b971c27a517759ebc6d47eb23230abad6d8efb8d9c64f99a957d1d7",
+    "hash": "b74e9527c9deedb34c9da5a6e055c6b29c4b5cf473d534aabe030bba370557ff"
+  },
+  {
+    "id": 3,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b74e9527c9deedb34c9da5a6e055c6b29c4b5cf473d534aabe030bba370557ff",
+    "hash": "50931341c4172364ca781c2233d07084a4aaa8cb208055b87912f75993a7cb04"
+  },
+  {
+    "id": 4,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "50931341c4172364ca781c2233d07084a4aaa8cb208055b87912f75993a7cb04",
+    "hash": "31908d9268c1743e0304bd33595073289bc5ce5bc4aa11ab7c5aea9048c541fc"
+  },
+  {
+    "id": 5,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "31908d9268c1743e0304bd33595073289bc5ce5bc4aa11ab7c5aea9048c541fc",
+    "hash": "f4ba60c3bb52d5dabd40684291cbe6af897cf60969d472d38646c63604bf8d65"
+  },
+  {
+    "id": 6,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "f4ba60c3bb52d5dabd40684291cbe6af897cf60969d472d38646c63604bf8d65",
+    "hash": "e8228b2f3978e1d0455bbe8ad4012600bb1bc5fcf98d282456c94f70a48075ae"
+  },
+  {
+    "id": 7,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "e8228b2f3978e1d0455bbe8ad4012600bb1bc5fcf98d282456c94f70a48075ae",
+    "hash": "8eb29cbc8f34410bf43684ba18d068c21de8d0e61969c9a38838129c6a13607f"
+  },
+  {
+    "id": 8,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "8eb29cbc8f34410bf43684ba18d068c21de8d0e61969c9a38838129c6a13607f",
+    "hash": "d6acb0e675a152c8b16871ab6c40c96cf13350ed3fa600a5a37754d8c750437b"
+  },
+  {
+    "id": 9,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d6acb0e675a152c8b16871ab6c40c96cf13350ed3fa600a5a37754d8c750437b",
+    "hash": "b0b98cf1db0b477672f38ed2467633d6b917452a0fdb962f0d1ceab1b6b3c5eb"
+  },
+  {
+    "id": 10,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b0b98cf1db0b477672f38ed2467633d6b917452a0fdb962f0d1ceab1b6b3c5eb",
+    "hash": "d7084a384807eb582b51566df50ea1b29d4ff437e0ed380325fe9fbf5ff1e2a4"
+  },
+  {
+    "id": 11,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d7084a384807eb582b51566df50ea1b29d4ff437e0ed380325fe9fbf5ff1e2a4",
+    "hash": "07171caa530eed9ec023f54fe1e7b2adab4dde97adbf216b49ee9b23a9793cc2"
+  },
+  {
+    "id": 12,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "07171caa530eed9ec023f54fe1e7b2adab4dde97adbf216b49ee9b23a9793cc2",
+    "hash": "93cd559081944b369e891e7e843364d242da7702ccf5e8754092fca49e543212"
+  },
+  {
+    "id": 13,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "93cd559081944b369e891e7e843364d242da7702ccf5e8754092fca49e543212",
+    "hash": "5945d0a235b3d058188472445ab33e35301f155b0563926576a6eb680403d52c"
+  },
+  {
+    "id": 14,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "5945d0a235b3d058188472445ab33e35301f155b0563926576a6eb680403d52c",
+    "hash": "f596047d2364d2afcee232673d4806e693bf92cb26e31b9b23d6efa2602c4cee"
+  },
+  {
+    "id": 15,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f596047d2364d2afcee232673d4806e693bf92cb26e31b9b23d6efa2602c4cee",
+    "hash": "3da91d61d72e24be7458f181fa630204972be7a0d360070808fc5dfdc95bf2e9"
+  },
+  {
+    "id": 16,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3da91d61d72e24be7458f181fa630204972be7a0d360070808fc5dfdc95bf2e9",
+    "hash": "8baff1296e48757abc6f392353a093496023803cda8b4955cf61c7573650b7b1"
+  },
+  {
+    "id": 17,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8baff1296e48757abc6f392353a093496023803cda8b4955cf61c7573650b7b1",
+    "hash": "73190380b1bc52fc526bcc5d683262a1f806dad276af75a02e9865019385ba02"
+  },
+  {
+    "id": 84,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "contract"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "73190380b1bc52fc526bcc5d683262a1f806dad276af75a02e9865019385ba02",
+    "hash": "6bbc52c55e9c3beb33197425ffaabf75143350260ae8c89df288e2c27568e9af"
+  },
+  {
+    "id": 85,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "contract"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "6bbc52c55e9c3beb33197425ffaabf75143350260ae8c89df288e2c27568e9af",
+    "hash": "7225b7caf578b0bbe4e2065dab12b1acda8783a3bcce549445a65b56bd2e2048"
+  },
+  {
+    "id": 86,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "contract"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "7225b7caf578b0bbe4e2065dab12b1acda8783a3bcce549445a65b56bd2e2048",
+    "hash": "c16a59e90881acf3b148f5158d3ff71457641ac61ef08639b940ca7c06680ffd"
+  },
+  {
+    "id": 87,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "payroll"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c16a59e90881acf3b148f5158d3ff71457641ac61ef08639b940ca7c06680ffd",
+    "hash": "767c54c4b9f7f3fb0e0889fa9c29bbb0c89bfd56bdcec5b97f56e9372165ba44"
+  },
+  {
+    "id": 88,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "payroll"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "767c54c4b9f7f3fb0e0889fa9c29bbb0c89bfd56bdcec5b97f56e9372165ba44",
+    "hash": "1307bedae17879d6ea8780419d499aa0c849eb56d904595cc23b06b61d3b6b08"
+  },
+  {
+    "id": 89,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "payroll"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "1307bedae17879d6ea8780419d499aa0c849eb56d904595cc23b06b61d3b6b08",
+    "hash": "0030e8df7edc7096ad04134def4364aa785b0acb052f8eb72606867a322f9127"
+  },
+  {
+    "id": 90,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "0030e8df7edc7096ad04134def4364aa785b0acb052f8eb72606867a322f9127",
+    "hash": "53b6152c69b0cb5e1da38bf9c954ebc6971047e0297f47b4df39dd371909a2a4"
+  },
+  {
+    "id": 91,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "53b6152c69b0cb5e1da38bf9c954ebc6971047e0297f47b4df39dd371909a2a4",
+    "hash": "602611538a6a42ededcfaa7b34d89397deb5e1f4c66aad0ae0dd99c55bb308eb"
+  },
+  {
+    "id": 92,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "602611538a6a42ededcfaa7b34d89397deb5e1f4c66aad0ae0dd99c55bb308eb",
+    "hash": "d961b05b60517f670f33fd779abc9c693fd2489fb446f319f9cd64273e069da5"
+  },
+  {
+    "id": 93,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d961b05b60517f670f33fd779abc9c693fd2489fb446f319f9cd64273e069da5",
+    "hash": "db750478d0b6a1d397ef8a608c0e0525d1f20745c449cf5b860181773738fb4c"
+  },
+  {
+    "id": 94,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "db750478d0b6a1d397ef8a608c0e0525d1f20745c449cf5b860181773738fb4c",
+    "hash": "c26b1c4506c173c685702ca41747bdd1a3e811fac90299ea1e41be0224fdf12a"
+  },
+  {
+    "id": 95,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c26b1c4506c173c685702ca41747bdd1a3e811fac90299ea1e41be0224fdf12a",
+    "hash": "789f8740ac2dedcb3c2edb876832c4bdedfcefbdfe08c9dce1b76e60102b5516"
+  },
+  {
+    "id": 96,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [
+      "contract"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "789f8740ac2dedcb3c2edb876832c4bdedfcefbdfe08c9dce1b76e60102b5516",
+    "hash": "4631fdc67be01cd73f7633d27c9ed40ad04a3c84f600ae70e9211c0564d8c6f3"
+  },
+  {
+    "id": 97,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [
+      "contract"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4631fdc67be01cd73f7633d27c9ed40ad04a3c84f600ae70e9211c0564d8c6f3",
+    "hash": "774a1bd42c3c2e75a793f3bc528c39123eb336f779c6308fc7c36fa26df1fd25"
+  },
+  {
+    "id": 98,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [
+      "contract"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "774a1bd42c3c2e75a793f3bc528c39123eb336f779c6308fc7c36fa26df1fd25",
+    "hash": "d0ccb22c7ebbfc1d3b95a389624f6566bd51ab7472e8f8a784f849225108c099"
+  },
+  {
+    "id": 99,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [
+      "payroll"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "d0ccb22c7ebbfc1d3b95a389624f6566bd51ab7472e8f8a784f849225108c099",
+    "hash": "504a200e02912af4cb898ee52ba8bfea5f8ccea825a47f8aaa4926639bbda766"
+  },
+  {
+    "id": 100,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [
+      "payroll"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "504a200e02912af4cb898ee52ba8bfea5f8ccea825a47f8aaa4926639bbda766",
+    "hash": "49a47d6495e243a7b9982e02b31af8935ea03caa02678cc24e4c4d75d870388c"
+  },
+  {
+    "id": 101,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [
+      "payroll"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "49a47d6495e243a7b9982e02b31af8935ea03caa02678cc24e4c4d75d870388c",
+    "hash": "b77c5b4e08c3fb1dd71bbb733134ff20cbd7ebc11269cb0d99b3b1203e19dc22"
+  },
+  {
+    "id": 144,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "b77c5b4e08c3fb1dd71bbb733134ff20cbd7ebc11269cb0d99b3b1203e19dc22",
+    "hash": "1420e7cf0f0732ea5a4fcd031e7b9114d095cfd2175bc200ce1aed2e3c699bdd"
+  },
+  {
+    "id": 145,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "1420e7cf0f0732ea5a4fcd031e7b9114d095cfd2175bc200ce1aed2e3c699bdd",
+    "hash": "fda72e859c9b649402c349dd89ed20bc8bb188c44b6b8e01e169f1fb0f00e85c"
+  },
+  {
+    "id": 146,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "fda72e859c9b649402c349dd89ed20bc8bb188c44b6b8e01e169f1fb0f00e85c",
+    "hash": "7c419b426663b08e60a0db2a73d8b3a4208f75de5c34a94cd0cd14ea1c61b2a9"
+  },
+  {
+    "id": 147,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7c419b426663b08e60a0db2a73d8b3a4208f75de5c34a94cd0cd14ea1c61b2a9",
+    "hash": "67c1db8c71b77f0cdfc8f94514d58f3ab8468f28fd80436e2a12b9df8c931957"
+  },
+  {
+    "id": 148,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "67c1db8c71b77f0cdfc8f94514d58f3ab8468f28fd80436e2a12b9df8c931957",
+    "hash": "87b70f379143131e423f6b492c20e8fbf48ca3f24c2df1f0f50cd79168589d26"
+  },
+  {
+    "id": 149,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "87b70f379143131e423f6b492c20e8fbf48ca3f24c2df1f0f50cd79168589d26",
+    "hash": "2aaf7f9ff483c61daa3d8b284b3c4c63f0e7d852938d762c4ad96b02a2b77d4e"
+  },
+  {
+    "id": 172,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2aaf7f9ff483c61daa3d8b284b3c4c63f0e7d852938d762c4ad96b02a2b77d4e",
+    "hash": "4893e0babb3a046990f7c239095ce66f0d6f17bb1154b040402a2e4a1a9008af"
+  },
+  {
+    "id": 173,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4893e0babb3a046990f7c239095ce66f0d6f17bb1154b040402a2e4a1a9008af",
+    "hash": "1e1f72c91c83c74a602a5162a9c9716a31ac8232f8ed38c912b9d88577144d93"
+  },
+  {
+    "id": 174,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "1e1f72c91c83c74a602a5162a9c9716a31ac8232f8ed38c912b9d88577144d93",
+    "hash": "6d54d5b3279e852f2e594a0cdb28cd61b69bae78bc1ebc77d61215bb1eb71842"
+  },
+  {
+    "id": 175,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6d54d5b3279e852f2e594a0cdb28cd61b69bae78bc1ebc77d61215bb1eb71842",
+    "hash": "a83269c715c8ac35c78846432d09a19d46d9a788764da873339266ddae247c0d"
+  },
+  {
+    "id": 176,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a83269c715c8ac35c78846432d09a19d46d9a788764da873339266ddae247c0d",
+    "hash": "24b43718627b43b8dc7301cce1dc5e4e40237b65fc7b4cba4e942503fe5392bb"
+  },
+  {
+    "id": 177,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "24b43718627b43b8dc7301cce1dc5e4e40237b65fc7b4cba4e942503fe5392bb",
+    "hash": "5809713b2425834631486dc985933b593aa37ab0a73d80e7160ff7beb9aa3fb8"
+  },
+  {
+    "id": 336,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "5809713b2425834631486dc985933b593aa37ab0a73d80e7160ff7beb9aa3fb8",
+    "hash": "87469757cca315b65917074e9582b1a1358100ab3c04578f555a9261c564f851"
+  },
+  {
+    "id": 337,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "87469757cca315b65917074e9582b1a1358100ab3c04578f555a9261c564f851",
+    "hash": "ed07d899e9312911047f6d873da195207288202e1f15e82c646da4a4ccc3add9"
+  },
+  {
+    "id": 338,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "ed07d899e9312911047f6d873da195207288202e1f15e82c646da4a4ccc3add9",
+    "hash": "537406c7b45a46d5c61a24e7b164f29fd51319449f44e3f9b8b57afe63b02b64"
+  },
+  {
+    "id": 339,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "537406c7b45a46d5c61a24e7b164f29fd51319449f44e3f9b8b57afe63b02b64",
+    "hash": "e9ac447bf49172f918fc823f9eed5888392e436bbdea963350fd6dd1d47e4020"
+  },
+  {
+    "id": 340,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "e9ac447bf49172f918fc823f9eed5888392e436bbdea963350fd6dd1d47e4020",
+    "hash": "146e2ff53b47b680d64c0b8234d2cf47f0d537b5cd677159a7197b5abc815cef"
+  },
+  {
+    "id": 341,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "146e2ff53b47b680d64c0b8234d2cf47f0d537b5cd677159a7197b5abc815cef",
+    "hash": "12b6682905f2f12428ea7b79703f3accb5da3254f874f6fbe1584832519f127e"
+  },
+  {
+    "id": 364,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "12b6682905f2f12428ea7b79703f3accb5da3254f874f6fbe1584832519f127e",
+    "hash": "ecaddf2339afcc6f5d46a7f843b46fba665e8f8c2018dc0184aba4dafb67d0ed"
+  },
+  {
+    "id": 365,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ecaddf2339afcc6f5d46a7f843b46fba665e8f8c2018dc0184aba4dafb67d0ed",
+    "hash": "6e6702ad773719a8037c3f8fd1eb36703403313dddb3478f348618f661c25f65"
+  },
+  {
+    "id": 366,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6e6702ad773719a8037c3f8fd1eb36703403313dddb3478f348618f661c25f65",
+    "hash": "02dce77c10ca8bd0cfeac5dfefb59f8728e65b1a61c8906ef68a8b0f0adc4a77"
+  },
+  {
+    "id": 367,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "02dce77c10ca8bd0cfeac5dfefb59f8728e65b1a61c8906ef68a8b0f0adc4a77",
+    "hash": "2f2f0a3956928d6eaff5976404696c5b6189d2458472527a73ea8315b6a61d18"
+  },
+  {
+    "id": 368,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2f2f0a3956928d6eaff5976404696c5b6189d2458472527a73ea8315b6a61d18",
+    "hash": "67b29b1df1f4f40d8fdce74ee68b77785505199c928d168a3de1e03ec7006798"
+  },
+  {
+    "id": 369,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "67b29b1df1f4f40d8fdce74ee68b77785505199c928d168a3de1e03ec7006798",
+    "hash": "4e25077ba86235dfcbbc4a600f05935f69bb33ba3ae7c6e80b69bd3cfc7b4cf8"
+  },
+  {
+    "id": 384,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4e25077ba86235dfcbbc4a600f05935f69bb33ba3ae7c6e80b69bd3cfc7b4cf8",
+    "hash": "725e3e047da13e9d1146f62bce532704039339c3d27403e6bc91b341cbea04f6"
+  },
+  {
+    "id": 385,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "725e3e047da13e9d1146f62bce532704039339c3d27403e6bc91b341cbea04f6",
+    "hash": "b4e42d1b7dff3d8c78fcaf1e4ce5e63d4db5a0115287db84b79b968ed9ccf61c"
+  },
+  {
+    "id": 386,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b4e42d1b7dff3d8c78fcaf1e4ce5e63d4db5a0115287db84b79b968ed9ccf61c",
+    "hash": "0eb65de63c365fb6a8e1111d977de978f6aae183a142ec2894d69aae712d813b"
+  },
+  {
+    "id": 387,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0eb65de63c365fb6a8e1111d977de978f6aae183a142ec2894d69aae712d813b",
+    "hash": "055663b4d09feae11e40c13f17949a71ca101c25f06c557427fee0880295655b"
+  },
+  {
+    "id": 388,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "055663b4d09feae11e40c13f17949a71ca101c25f06c557427fee0880295655b",
+    "hash": "7c6635bb3b3f9a0f8e790d7018af5282b4113bf7185cac9271e326376ec575bc"
+  },
+  {
+    "id": 389,
+    "user": "sorcerer",
+    "mode": "v2",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7c6635bb3b3f9a0f8e790d7018af5282b4113bf7185cac9271e326376ec575bc",
+    "hash": "766e2951551b9e49d7a53cd83786c09dc3beedb45ae22b0c49afdfa6818f4541"
+  },
+  {
+    "id": 412,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "766e2951551b9e49d7a53cd83786c09dc3beedb45ae22b0c49afdfa6818f4541",
+    "hash": "8a5247f9c0ae00e6847e6ce0af9a455942c051ef6f4daf0933594c80e4daa070"
+  },
+  {
+    "id": 413,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8a5247f9c0ae00e6847e6ce0af9a455942c051ef6f4daf0933594c80e4daa070",
+    "hash": "3c98d43bc43d20908a7d0c78b01d2242fc4c3101f58191d9b85626276f50758e"
+  },
+  {
+    "id": 414,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3c98d43bc43d20908a7d0c78b01d2242fc4c3101f58191d9b85626276f50758e",
+    "hash": "78c22b06718829864846c5dd85eb0be7c1ab088a12c6b92b92672deba344d17b"
+  },
+  {
+    "id": 415,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "78c22b06718829864846c5dd85eb0be7c1ab088a12c6b92b92672deba344d17b",
+    "hash": "b63bdfdc35751800d463fb7a9b91833c0c2e9f5a5bd6686b3250979c02958666"
+  },
+  {
+    "id": 416,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b63bdfdc35751800d463fb7a9b91833c0c2e9f5a5bd6686b3250979c02958666",
+    "hash": "867f43286d7486c9e6fe3d6fbdc8570f61efd90650e4d53997d1a7f3eca7a194"
+  },
+  {
+    "id": 417,
+    "user": "bob",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "867f43286d7486c9e6fe3d6fbdc8570f61efd90650e4d53997d1a7f3eca7a194",
+    "hash": "aa728c4657c6620a7cf5768504b8e3fabb9a08a82f4647b608e5c984078d4ad8"
+  },
+  {
+    "id": 480,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "aa728c4657c6620a7cf5768504b8e3fabb9a08a82f4647b608e5c984078d4ad8",
+    "hash": "e9d8d36e1bad9379eeb20e3690cbefe1ac3bad9732b6b2d7993587eb397ef602"
+  },
+  {
+    "id": 481,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e9d8d36e1bad9379eeb20e3690cbefe1ac3bad9732b6b2d7993587eb397ef602",
+    "hash": "943295ef97c6672575fdb44239842042f1ab9b9a979274d6a2ea838bf29b6b59"
+  },
+  {
+    "id": 482,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "943295ef97c6672575fdb44239842042f1ab9b9a979274d6a2ea838bf29b6b59",
+    "hash": "e2accfc4376c0742f189a1b8afd35aa6d7c45206d5528fd6874283aaef27eae0"
+  },
+  {
+    "id": 508,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e2accfc4376c0742f189a1b8afd35aa6d7c45206d5528fd6874283aaef27eae0",
+    "hash": "0bbfc4d6ff69c1f36511e68707cb127a65382bc26de11746a6286637b322538e"
+  },
+  {
+    "id": 509,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0bbfc4d6ff69c1f36511e68707cb127a65382bc26de11746a6286637b322538e",
+    "hash": "f44fc56f47316b06549ca89b9b1b31c7d5abe21bdbf806de43e81e262284ebab"
+  },
+  {
+    "id": 510,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "f44fc56f47316b06549ca89b9b1b31c7d5abe21bdbf806de43e81e262284ebab",
+    "hash": "962534575b5ebd4b7ee98eb5afbd7a9f2a39aeaf655dd36283fea595d1821d33"
+  },
+  {
+    "id": 516,
+    "user": "carol",
+    "mode": "v2",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "962534575b5ebd4b7ee98eb5afbd7a9f2a39aeaf655dd36283fea595d1821d33",
+    "hash": "a9b3475e336d3124c28d62664ab4e3f8be8ac62972f5c3d6d484714923d9e1a5"
+  },
+  {
+    "id": 517,
+    "user": "carol",
+    "mode": "v2",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a9b3475e336d3124c28d62664ab4e3f8be8ac62972f5c3d6d484714923d9e1a5",
+    "hash": "d5201928245ee4b4c7c7cddd8c1739a60e8d8f10879b6ab909faff9874a53097"
+  },
+  {
+    "id": 522,
+    "user": "eve",
+    "mode": "v2",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "d5201928245ee4b4c7c7cddd8c1739a60e8d8f10879b6ab909faff9874a53097",
+    "hash": "68e23c4e5f9ee079d6c021be2d47d6698db5d98b675f7143280a2fb2526e1fe6"
+  },
+  {
+    "id": 528,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "68e23c4e5f9ee079d6c021be2d47d6698db5d98b675f7143280a2fb2526e1fe6",
+    "hash": "5d48e15d281c6bce6bce46f391b5201bbf2b78466db180bf6949e06dfea2a30a"
+  },
+  {
+    "id": 529,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5d48e15d281c6bce6bce46f391b5201bbf2b78466db180bf6949e06dfea2a30a",
+    "hash": "9f94cc9c4c820715589e5782f74901a21ab9aacdd7248f869f58528656da9909"
+  },
+  {
+    "id": 530,
+    "user": "wizard",
+    "mode": "v2",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9f94cc9c4c820715589e5782f74901a21ab9aacdd7248f869f58528656da9909",
+    "hash": "7f0117479e16bef8eb7109574398d51088d2792582f1d12317ddb84ae169f583"
+  },
+  {
+    "id": 556,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7f0117479e16bef8eb7109574398d51088d2792582f1d12317ddb84ae169f583",
+    "hash": "a636fe7e8250d514c2f946a876ab1a33db021f0a7683f440cb93ffe23f8ac544"
+  },
+  {
+    "id": 557,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a636fe7e8250d514c2f946a876ab1a33db021f0a7683f440cb93ffe23f8ac544",
+    "hash": "b2e1c678f9cb76c7ab52e596c9ffece496a9994cc663232d6588e716285217e7"
+  },
+  {
+    "id": 558,
+    "user": "alice",
+    "mode": "v2",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b2e1c678f9cb76c7ab52e596c9ffece496a9994cc663232d6588e716285217e7",
+    "hash": "e58907ec622e002405bdd4a957eea40415db678adf7e7092fd33d0370e176806"
+  },
+  {
+    "id": 0,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "e58907ec622e002405bdd4a957eea40415db678adf7e7092fd33d0370e176806",
+    "hash": "49dfebc84b6cb80c7f57b87eb763722fe9573f2bab18e4ac599b2069b0f44fc0"
+  },
+  {
+    "id": 1,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "49dfebc84b6cb80c7f57b87eb763722fe9573f2bab18e4ac599b2069b0f44fc0",
+    "hash": "eea290f189851685aa0a4bc35e78007cb02df10a7431fe39516e7929247d7ca1"
+  },
+  {
+    "id": 2,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "eea290f189851685aa0a4bc35e78007cb02df10a7431fe39516e7929247d7ca1",
+    "hash": "d2a9a3904f9a58af4390911f92e94f61fe5be9a353eed349bb45c05c1a329e25"
+  },
+  {
+    "id": 3,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d2a9a3904f9a58af4390911f92e94f61fe5be9a353eed349bb45c05c1a329e25",
+    "hash": "826f265d412b3289b48eea7b9031f27a3b5b785f89bd732b9b2cb06013342b82"
+  },
+  {
+    "id": 4,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "826f265d412b3289b48eea7b9031f27a3b5b785f89bd732b9b2cb06013342b82",
+    "hash": "18bd022ee5b55017f669308302802e5a680a0e0b20bfb384509a121fca6c9ed3"
+  },
+  {
+    "id": 5,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "18bd022ee5b55017f669308302802e5a680a0e0b20bfb384509a121fca6c9ed3",
+    "hash": "c3ddf095bd373ae28869ae614ab98dcbacacb1fae61ec3bcdb1ab47cdc17c73c"
+  },
+  {
+    "id": 6,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "c3ddf095bd373ae28869ae614ab98dcbacacb1fae61ec3bcdb1ab47cdc17c73c",
+    "hash": "7b929444dda3b9c094e82d0dbf485b5cf4c3553d0cf1f3d366f216acfa8f39c9"
+  },
+  {
+    "id": 7,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "7b929444dda3b9c094e82d0dbf485b5cf4c3553d0cf1f3d366f216acfa8f39c9",
+    "hash": "d0f6898b9697c4b8e6baf60ee5c4f4d8c4c9097f24b6c5e9f9a79caa70ff739c"
+  },
+  {
+    "id": 8,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "d0f6898b9697c4b8e6baf60ee5c4f4d8c4c9097f24b6c5e9f9a79caa70ff739c",
+    "hash": "2b5baed4d3dd3a8ebe4686294e110a5b1f05b88ab62188f124c88549c5cc6265"
+  },
+  {
+    "id": 9,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2b5baed4d3dd3a8ebe4686294e110a5b1f05b88ab62188f124c88549c5cc6265",
+    "hash": "0031064da16e0e9eaa443af2509be3e369a45420362b53989dc621271d4cb9f5"
+  },
+  {
+    "id": 10,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0031064da16e0e9eaa443af2509be3e369a45420362b53989dc621271d4cb9f5",
+    "hash": "500d2a589912cf823eb627a73624126cfe4d66ae70b4e16c3f591365f6fb63ea"
+  },
+  {
+    "id": 11,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "500d2a589912cf823eb627a73624126cfe4d66ae70b4e16c3f591365f6fb63ea",
+    "hash": "fa8c68eded9c38dd54f9925baf5e88c9ac83e38356d036835796339b3249238f"
+  },
+  {
+    "id": 12,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "fa8c68eded9c38dd54f9925baf5e88c9ac83e38356d036835796339b3249238f",
+    "hash": "b5ef175d5df43e2d7abecc102b578158e2dde16c1c81ed5e0e595f696361af34"
+  },
+  {
+    "id": 13,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "b5ef175d5df43e2d7abecc102b578158e2dde16c1c81ed5e0e595f696361af34",
+    "hash": "06d50bb323727d1b622e359b081c1abc33a3815a65746dc92d77ec9c32a96f4d"
+  },
+  {
+    "id": 14,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "06d50bb323727d1b622e359b081c1abc33a3815a65746dc92d77ec9c32a96f4d",
+    "hash": "a9b987555aa7c87ffc63fc5f23be0d82a06f53238208de9e545284177ecee8f5"
+  },
+  {
+    "id": 15,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a9b987555aa7c87ffc63fc5f23be0d82a06f53238208de9e545284177ecee8f5",
+    "hash": "ec4307f0561e5df78fa9ff2442e5985010901c89310876bbf1f5c09848703a05"
+  },
+  {
+    "id": 16,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ec4307f0561e5df78fa9ff2442e5985010901c89310876bbf1f5c09848703a05",
+    "hash": "bdb9fa97355fcc451e2d4c0ba24e3f8cd5d0e46b0018534f319ff96d7af176a2"
+  },
+  {
+    "id": 17,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "bdb9fa97355fcc451e2d4c0ba24e3f8cd5d0e46b0018534f319ff96d7af176a2",
+    "hash": "aadd9b10f9431f5b0dfd94627a6159d704b7c0bf752dd203e7906eb87effbab3"
+  },
+  {
+    "id": 84,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "contract"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "aadd9b10f9431f5b0dfd94627a6159d704b7c0bf752dd203e7906eb87effbab3",
+    "hash": "c00320eeead1bf9364bdc4aca4b5946daddd5d03615e5b9df94aebc26ed054dc"
+  },
+  {
+    "id": 85,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "contract"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "c00320eeead1bf9364bdc4aca4b5946daddd5d03615e5b9df94aebc26ed054dc",
+    "hash": "c20e4f92c0e4ce4434687e9a55ae83c7b694a4a663ef83f773dea9e2f5a9e5b5"
+  },
+  {
+    "id": 86,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "contract"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "c20e4f92c0e4ce4434687e9a55ae83c7b694a4a663ef83f773dea9e2f5a9e5b5",
+    "hash": "cd00d5100d161d8bb8fbcda7eb51873adbaec3cc3570d625d248e2122b331e1e"
+  },
+  {
+    "id": 87,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "payroll"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "cd00d5100d161d8bb8fbcda7eb51873adbaec3cc3570d625d248e2122b331e1e",
+    "hash": "c0fdc34b4112e1a5d31aae55b935d7712956b7d90e59c3d8decc4a01c6e6838f"
+  },
+  {
+    "id": 88,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "payroll"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c0fdc34b4112e1a5d31aae55b935d7712956b7d90e59c3d8decc4a01c6e6838f",
+    "hash": "0b109f09a7b5e2f6d3d27661dafe4a303edf6a33e355a7e26abd44394a045e59"
+  },
+  {
+    "id": 89,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "payroll"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0b109f09a7b5e2f6d3d27661dafe4a303edf6a33e355a7e26abd44394a045e59",
+    "hash": "46655f0d6df7691280c4c2eff346e644a09ababc0b37b911444e84dc9f6b4039"
+  },
+  {
+    "id": 90,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "46655f0d6df7691280c4c2eff346e644a09ababc0b37b911444e84dc9f6b4039",
+    "hash": "4cc7bc455c97a0240c856c09dabbae61c04c356142d95d8a2fe330af0999c089"
+  },
+  {
+    "id": 91,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "4cc7bc455c97a0240c856c09dabbae61c04c356142d95d8a2fe330af0999c089",
+    "hash": "231144f07899e12229eb5cbefa43ee5474655915d6819c8390eb6bbc3c9d3ec1"
+  },
+  {
+    "id": 92,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "231144f07899e12229eb5cbefa43ee5474655915d6819c8390eb6bbc3c9d3ec1",
+    "hash": "2c3f9e10687a5ea1be22b3e70f193fa495aa34bb4d7b66db3bd47bfa27e931b2"
+  },
+  {
+    "id": 93,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2c3f9e10687a5ea1be22b3e70f193fa495aa34bb4d7b66db3bd47bfa27e931b2",
+    "hash": "0e505710970bdf03d90b3dd73da99664ecd046e25172af6920f21216b94cc94e"
+  },
+  {
+    "id": 94,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0e505710970bdf03d90b3dd73da99664ecd046e25172af6920f21216b94cc94e",
+    "hash": "13dceb5ea595ce1b84c236f025f50b7e7f7c6e2e36cf911b46d8d5032e760760"
+  },
+  {
+    "id": 95,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "13dceb5ea595ce1b84c236f025f50b7e7f7c6e2e36cf911b46d8d5032e760760",
+    "hash": "59f083d4ae17ae09f157fb0b82d8d869a6a81fb90363757ee6117b6a04ec5f7f"
+  },
+  {
+    "id": 96,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "contract"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "59f083d4ae17ae09f157fb0b82d8d869a6a81fb90363757ee6117b6a04ec5f7f",
+    "hash": "c255340f83a1c9fac51627a8ba886ab7458e7abefb4a85976a92b94d356de5c6"
+  },
+  {
+    "id": 97,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "contract"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c255340f83a1c9fac51627a8ba886ab7458e7abefb4a85976a92b94d356de5c6",
+    "hash": "5373fb8ee52df0ad7fc5990e34316b16fe136a7295aec9e8615968e1a3b6d382"
+  },
+  {
+    "id": 98,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "contract"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5373fb8ee52df0ad7fc5990e34316b16fe136a7295aec9e8615968e1a3b6d382",
+    "hash": "28c4ada41d2838f7eb6e81157fecad402aea0068761f44bfdf68358869401c43"
+  },
+  {
+    "id": 99,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "payroll"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "28c4ada41d2838f7eb6e81157fecad402aea0068761f44bfdf68358869401c43",
+    "hash": "3fda496c19ca4acb5769e8b5b243e72715546267cccf230836d1ad301e11e6e8"
+  },
+  {
+    "id": 100,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "payroll"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "3fda496c19ca4acb5769e8b5b243e72715546267cccf230836d1ad301e11e6e8",
+    "hash": "f61b5991a5e4815bcd6b131d4c3a5653e0f17b36248741c5b5e3ee9995d16a9c"
+  },
+  {
+    "id": 101,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [
+      "payroll"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "f61b5991a5e4815bcd6b131d4c3a5653e0f17b36248741c5b5e3ee9995d16a9c",
+    "hash": "37157245b5be20027a8788d9b9d1610ceb4cde7206a5f09403bf410339b29d49"
+  },
+  {
+    "id": 144,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "37157245b5be20027a8788d9b9d1610ceb4cde7206a5f09403bf410339b29d49",
+    "hash": "b6782fabd3575fffdb8d9c9109e12ff064c45ea0958952ef764d546802f48d5a"
+  },
+  {
+    "id": 145,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b6782fabd3575fffdb8d9c9109e12ff064c45ea0958952ef764d546802f48d5a",
+    "hash": "ef342c38c7a533fa862962feda7a7ad13bfb5bf51d6f726531705d45d303b090"
+  },
+  {
+    "id": 146,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ef342c38c7a533fa862962feda7a7ad13bfb5bf51d6f726531705d45d303b090",
+    "hash": "7f249eec86de82a1e248c5559c9772cea42dfaacd53b43c4afd8e882addf98b3"
+  },
+  {
+    "id": 147,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7f249eec86de82a1e248c5559c9772cea42dfaacd53b43c4afd8e882addf98b3",
+    "hash": "8f176c71e0320960e26ed50e4044ec4dbf9ad5174a21660ae5fe615c38534ee8"
+  },
+  {
+    "id": 148,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8f176c71e0320960e26ed50e4044ec4dbf9ad5174a21660ae5fe615c38534ee8",
+    "hash": "509ac9bf41f3c74dc7c7e998c0f9d24ae028ecd76156d0a6b6a2b9fe7830c2f2"
+  },
+  {
+    "id": 149,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "509ac9bf41f3c74dc7c7e998c0f9d24ae028ecd76156d0a6b6a2b9fe7830c2f2",
+    "hash": "c40f77c589286501421cb9c2c85c01338baa2633c49cb91d0ce4d75ee186f0df"
+  },
+  {
+    "id": 172,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c40f77c589286501421cb9c2c85c01338baa2633c49cb91d0ce4d75ee186f0df",
+    "hash": "b6e38511b11236a8619b1251d262b29389787e198e447303a8f17918670c5ff5"
+  },
+  {
+    "id": 173,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b6e38511b11236a8619b1251d262b29389787e198e447303a8f17918670c5ff5",
+    "hash": "2c2bf753609d128675eb358bd78af309df9933ca408323513bbd33ac55e05ac9"
+  },
+  {
+    "id": 174,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2c2bf753609d128675eb358bd78af309df9933ca408323513bbd33ac55e05ac9",
+    "hash": "de015840c379aefa2fa86002dac04aa6a8cd8ef6f474e4c59784f3c9e146ad8f"
+  },
+  {
+    "id": 175,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "de015840c379aefa2fa86002dac04aa6a8cd8ef6f474e4c59784f3c9e146ad8f",
+    "hash": "ff3eb288695647100311ed8f7eb522d1e138412ea34647b0c145faaa0e5806d8"
+  },
+  {
+    "id": 176,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ff3eb288695647100311ed8f7eb522d1e138412ea34647b0c145faaa0e5806d8",
+    "hash": "d4c4512af7c5bf428b7e9faf05e77886f52c0929f4594bc0aee670fe21f60481"
+  },
+  {
+    "id": 177,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d4c4512af7c5bf428b7e9faf05e77886f52c0929f4594bc0aee670fe21f60481",
+    "hash": "7f377729289bc8475613052712e768d1a314b59099f813bf382a1903192551a4"
+  },
+  {
+    "id": 336,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "7f377729289bc8475613052712e768d1a314b59099f813bf382a1903192551a4",
+    "hash": "9f7d830808830e5a746a69d8fd40ab12e0f1842908472cf5a0841cc2522e9af2"
+  },
+  {
+    "id": 337,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9f7d830808830e5a746a69d8fd40ab12e0f1842908472cf5a0841cc2522e9af2",
+    "hash": "63a3c101511b318c6d63451e022f76f560c5d40dbeb126866ebfe10abc02f991"
+  },
+  {
+    "id": 338,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "63a3c101511b318c6d63451e022f76f560c5d40dbeb126866ebfe10abc02f991",
+    "hash": "5f99f5dcdd8fa7b8794eda88bf2e528629acff810628d86abb69349fe5b268ee"
+  },
+  {
+    "id": 339,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5f99f5dcdd8fa7b8794eda88bf2e528629acff810628d86abb69349fe5b268ee",
+    "hash": "49d40599639da8245007409cd4df25e244aa712a28a106baa854913aa476f043"
+  },
+  {
+    "id": 340,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "49d40599639da8245007409cd4df25e244aa712a28a106baa854913aa476f043",
+    "hash": "db208d5fc26f009191c5130a8e0421f8443c85c4bb3bcaec86f7da4ddf8a8ada"
+  },
+  {
+    "id": 341,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "db208d5fc26f009191c5130a8e0421f8443c85c4bb3bcaec86f7da4ddf8a8ada",
+    "hash": "3c018973bb8cd34dc8b0a5e33e04c9a17444a40181e424b9a6bf2c64ccd8d933"
+  },
+  {
+    "id": 364,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3c018973bb8cd34dc8b0a5e33e04c9a17444a40181e424b9a6bf2c64ccd8d933",
+    "hash": "e1f824bb742db3804706e3d567fdd5cf4e8ffc0370d10103de25e34e27b6091b"
+  },
+  {
+    "id": 365,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e1f824bb742db3804706e3d567fdd5cf4e8ffc0370d10103de25e34e27b6091b",
+    "hash": "ab41634c6a306afefce43eabba8b9dcb929c7b6ca960d626afdd179c2e0d3cfb"
+  },
+  {
+    "id": 366,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ab41634c6a306afefce43eabba8b9dcb929c7b6ca960d626afdd179c2e0d3cfb",
+    "hash": "c4714b870ad79d95b4b05893f60f8c2d6d4101f665d801ee3b3b1ccf511d75fe"
+  },
+  {
+    "id": 367,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c4714b870ad79d95b4b05893f60f8c2d6d4101f665d801ee3b3b1ccf511d75fe",
+    "hash": "b7b37ebf9fdffc1bd18c420a38ed70c75a238f3d9e2658b89aabeaf8a96bf5b9"
+  },
+  {
+    "id": 368,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b7b37ebf9fdffc1bd18c420a38ed70c75a238f3d9e2658b89aabeaf8a96bf5b9",
+    "hash": "ae8d0f8b06342cfb52dfcef4f161f6d4759b90e6100ab452da0979a524745afc"
+  },
+  {
+    "id": 369,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ae8d0f8b06342cfb52dfcef4f161f6d4759b90e6100ab452da0979a524745afc",
+    "hash": "aaf4857f467fe6c259411008394c9ab08fd5a815a58a612ff764c4f7d709e820"
+  },
+  {
+    "id": 384,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "aaf4857f467fe6c259411008394c9ab08fd5a815a58a612ff764c4f7d709e820",
+    "hash": "5be2636440bdf5114058fb25288d9fc9a7b4d213b74f9913cb88775089a95366"
+  },
+  {
+    "id": 385,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5be2636440bdf5114058fb25288d9fc9a7b4d213b74f9913cb88775089a95366",
+    "hash": "c41ebead7bca6514a4a63b2ef8a92fa65b1c5a6fb418ad113f00c9f0781b31c1"
+  },
+  {
+    "id": 386,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c41ebead7bca6514a4a63b2ef8a92fa65b1c5a6fb418ad113f00c9f0781b31c1",
+    "hash": "00921b3071ba2d4a87b69420278cfe55d9148b41e336edf83e76946720236785"
+  },
+  {
+    "id": 387,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "00921b3071ba2d4a87b69420278cfe55d9148b41e336edf83e76946720236785",
+    "hash": "a7187d1a3aa3d3b28e84e07bb4931d4f388b3987570321abece8c9695b3a2eb7"
+  },
+  {
+    "id": 388,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a7187d1a3aa3d3b28e84e07bb4931d4f388b3987570321abece8c9695b3a2eb7",
+    "hash": "b3b7a904ec80533cae4fa0ba52016cb650a55772ecd864af2704c089c5507a9a"
+  },
+  {
+    "id": 389,
+    "user": "sorcerer",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b3b7a904ec80533cae4fa0ba52016cb650a55772ecd864af2704c089c5507a9a",
+    "hash": "1db2fb66d90ef7cdc0a4ef6c2a20ec903cd43221022e350b83401f7d57194130"
+  },
+  {
+    "id": 412,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "1db2fb66d90ef7cdc0a4ef6c2a20ec903cd43221022e350b83401f7d57194130",
+    "hash": "f57699e9a3c938245805ddf843e789fcfb1d87e918171b1eea16981021950d0e"
+  },
+  {
+    "id": 413,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f57699e9a3c938245805ddf843e789fcfb1d87e918171b1eea16981021950d0e",
+    "hash": "6dfa1ceebcbce7042ea0bdc0ea7a00a46cb3ce8fd4074c14fff0a3365338d877"
+  },
+  {
+    "id": 414,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6dfa1ceebcbce7042ea0bdc0ea7a00a46cb3ce8fd4074c14fff0a3365338d877",
+    "hash": "c042e236ec0a0603f3b19a93737118edca4e217887ccddb76619c322a4157b5c"
+  },
+  {
+    "id": 415,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c042e236ec0a0603f3b19a93737118edca4e217887ccddb76619c322a4157b5c",
+    "hash": "018026db2e361b1e893292bac79e28f3078145fe553997601b94890e43130d48"
+  },
+  {
+    "id": 416,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "018026db2e361b1e893292bac79e28f3078145fe553997601b94890e43130d48",
+    "hash": "983f556153a7f098d46db0c8b9f4dc55012b029e8db30ed7be1a029283d33621"
+  },
+  {
+    "id": 417,
+    "user": "bob",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "983f556153a7f098d46db0c8b9f4dc55012b029e8db30ed7be1a029283d33621",
+    "hash": "8950cfaad7edae4d7283d8ceed936db054c2f4d513f94f2aec96fc23bd1712fc"
+  },
+  {
+    "id": 480,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8950cfaad7edae4d7283d8ceed936db054c2f4d513f94f2aec96fc23bd1712fc",
+    "hash": "b42ce72914607705cbe77ea1ec60a24e0f2f89012b53fe13f918944bfa6ad9f0"
+  },
+  {
+    "id": 481,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b42ce72914607705cbe77ea1ec60a24e0f2f89012b53fe13f918944bfa6ad9f0",
+    "hash": "029a8d0b0b5c9f004b87356857341a588ad1d16b31159cb79d9c6df67dad127a"
+  },
+  {
+    "id": 482,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "029a8d0b0b5c9f004b87356857341a588ad1d16b31159cb79d9c6df67dad127a",
+    "hash": "c3ebe609e8db4ea2329961003bd1e1857789d7a9f69de09d15affc79ec699ccf"
+  },
+  {
+    "id": 508,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "c3ebe609e8db4ea2329961003bd1e1857789d7a9f69de09d15affc79ec699ccf",
+    "hash": "572f4a00e01c15012c73c08f2dcbda19d67e3aafb985c5f35ddf83e85ebad613"
+  },
+  {
+    "id": 509,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "572f4a00e01c15012c73c08f2dcbda19d67e3aafb985c5f35ddf83e85ebad613",
+    "hash": "2256b4bc5b72b676620bce4225cbde8758d0e45e2efee1a34ac137a6053a308a"
+  },
+  {
+    "id": 510,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2256b4bc5b72b676620bce4225cbde8758d0e45e2efee1a34ac137a6053a308a",
+    "hash": "2a47eaf125bb3bc74a88a2fa4124c7f63775a2a26bdaa61217040b04a98a56e1"
+  },
+  {
+    "id": 516,
+    "user": "carol",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2a47eaf125bb3bc74a88a2fa4124c7f63775a2a26bdaa61217040b04a98a56e1",
+    "hash": "78a9a26c6a63c554624b84ae6a222d0d9e5705439a3daa87c425fdc98accc306"
+  },
+  {
+    "id": 517,
+    "user": "carol",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "78a9a26c6a63c554624b84ae6a222d0d9e5705439a3daa87c425fdc98accc306",
+    "hash": "454772116cb2e3f257cb593e06c5677468fedcf941fe619503e0a6a2f65b689b"
+  },
+  {
+    "id": 522,
+    "user": "eve",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "454772116cb2e3f257cb593e06c5677468fedcf941fe619503e0a6a2f65b689b",
+    "hash": "8e7eb952bd94df066ec8239c8455ce692c19a27370432cb0c34ba7ce03c01dd1"
+  },
+  {
+    "id": 528,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8e7eb952bd94df066ec8239c8455ce692c19a27370432cb0c34ba7ce03c01dd1",
+    "hash": "42f96f149bd0b9158fe3af0082d1f16421b0bca4536e6b0d197ec5e27a5642d2"
+  },
+  {
+    "id": 529,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "42f96f149bd0b9158fe3af0082d1f16421b0bca4536e6b0d197ec5e27a5642d2",
+    "hash": "447aaffb062dab61d9ab9782299b2ad3708d4f22440099c6e553b79bf5063515"
+  },
+  {
+    "id": 530,
+    "user": "wizard",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "447aaffb062dab61d9ab9782299b2ad3708d4f22440099c6e553b79bf5063515",
+    "hash": "851e714eccfc2a23895be828ae05182750e624d4da5eb971862d3ef2e00f7901"
+  },
+  {
+    "id": 556,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "851e714eccfc2a23895be828ae05182750e624d4da5eb971862d3ef2e00f7901",
+    "hash": "cb8ae6f4a0f34984b9f882d12a2a580d858c191e41993245b55d8fe5126b1499"
+  },
+  {
+    "id": 557,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "cb8ae6f4a0f34984b9f882d12a2a580d858c191e41993245b55d8fe5126b1499",
+    "hash": "19dece2a0549858a0acb6806cb336f975ea9bfb18777a8f3cbdddbd9edb2a431"
+  },
+  {
+    "id": 558,
+    "user": "alice",
+    "mode": "v2_no_semantic",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "19dece2a0549858a0acb6806cb336f975ea9bfb18777a8f3cbdddbd9edb2a431",
+    "hash": "7b80019070e8f63ab50707c1dac0a06fce0b476e941b0bb3aa982e46414390fa"
+  },
+  {
+    "id": 0,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "7b80019070e8f63ab50707c1dac0a06fce0b476e941b0bb3aa982e46414390fa",
+    "hash": "658cdee6ea8bec56f9565fe30bacd81e2ffb5e5dd6c0517435ded94841ccc0b6"
+  },
+  {
+    "id": 1,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "658cdee6ea8bec56f9565fe30bacd81e2ffb5e5dd6c0517435ded94841ccc0b6",
+    "hash": "066bd894109c0a08643349486d6206e58136f5420de87fe2720c7f5ecfb9eb34"
+  },
+  {
+    "id": 2,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "066bd894109c0a08643349486d6206e58136f5420de87fe2720c7f5ecfb9eb34",
+    "hash": "f85b475e594cbc7afd897edd7ea8bd18c761ab1cb932d71607bafbf52797d4f1"
+  },
+  {
+    "id": 3,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f85b475e594cbc7afd897edd7ea8bd18c761ab1cb932d71607bafbf52797d4f1",
+    "hash": "40ccedab746fbabbf525aebd6c68321e4a9e222f09d7e979777d37dc8f566c4b"
+  },
+  {
+    "id": 4,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "40ccedab746fbabbf525aebd6c68321e4a9e222f09d7e979777d37dc8f566c4b",
+    "hash": "9e81e7132ce5814915d0bff54452676d30660f727249e57a8c1ef2a7194800ea"
+  },
+  {
+    "id": 5,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9e81e7132ce5814915d0bff54452676d30660f727249e57a8c1ef2a7194800ea",
+    "hash": "8307773959b09197fbb2f95b3b3734938eef44258fa13d68b75d6b9c3d5a9c5e"
+  },
+  {
+    "id": 6,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "8307773959b09197fbb2f95b3b3734938eef44258fa13d68b75d6b9c3d5a9c5e",
+    "hash": "96ef4187eb1f35e06844277abc5fdac511e9196841ccb3be425ccf568756037c"
+  },
+  {
+    "id": 7,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "96ef4187eb1f35e06844277abc5fdac511e9196841ccb3be425ccf568756037c",
+    "hash": "3c8b4d8e0ae630fa940386fef8d362896b7390c01599fb33a044c450bdd9bc13"
+  },
+  {
+    "id": 8,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "3c8b4d8e0ae630fa940386fef8d362896b7390c01599fb33a044c450bdd9bc13",
+    "hash": "a10e3978d0daf93c6fd6c3f4c8d943b460070842a4349db5c066c18421319bf9"
+  },
+  {
+    "id": 9,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a10e3978d0daf93c6fd6c3f4c8d943b460070842a4349db5c066c18421319bf9",
+    "hash": "b01f91b2f420065f48359835189b137e79fa76d688c0dd75e276f851c1b6ac7c"
+  },
+  {
+    "id": 10,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b01f91b2f420065f48359835189b137e79fa76d688c0dd75e276f851c1b6ac7c",
+    "hash": "b8cf33bf99cd74d7ea6c8dc2a5d2b39fef82c8ad6f500a5c417980b92adce1b3"
+  },
+  {
+    "id": 11,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b8cf33bf99cd74d7ea6c8dc2a5d2b39fef82c8ad6f500a5c417980b92adce1b3",
+    "hash": "b6f72f0a342508e8dbba78f1b04d5ead46cbd1d0015139a94a43520d53368308"
+  },
+  {
+    "id": 12,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "b6f72f0a342508e8dbba78f1b04d5ead46cbd1d0015139a94a43520d53368308",
+    "hash": "91e6dc8a3ffa2bede73d8505994ff9785acfb930cc337813adfd63b216444bbd"
+  },
+  {
+    "id": 13,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "91e6dc8a3ffa2bede73d8505994ff9785acfb930cc337813adfd63b216444bbd",
+    "hash": "52060065d46eceedf7ba4f25a0af408e3d026a6df1cc2602f2d29b9548db56e0"
+  },
+  {
+    "id": 14,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "52060065d46eceedf7ba4f25a0af408e3d026a6df1cc2602f2d29b9548db56e0",
+    "hash": "5c2da44059c7954fa000be1f846d297e796ff0a3fca1a91403d0106e1b54492e"
+  },
+  {
+    "id": 15,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5c2da44059c7954fa000be1f846d297e796ff0a3fca1a91403d0106e1b54492e",
+    "hash": "f6d6b474607d012b82e2c5d70ca67ddc23d545efe78d4ea13b865cb0dbe26ce9"
+  },
+  {
+    "id": 16,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f6d6b474607d012b82e2c5d70ca67ddc23d545efe78d4ea13b865cb0dbe26ce9",
+    "hash": "d77021c09e77632a9c7e30b1f51c2889d613119f3d52b58a60861cd55df17439"
+  },
+  {
+    "id": 17,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d77021c09e77632a9c7e30b1f51c2889d613119f3d52b58a60861cd55df17439",
+    "hash": "4f4d75e306065b7d194b508deb272e9e818556a79512e0b2b04f330f7e8b429c"
+  },
+  {
+    "id": 84,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "contract"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "4f4d75e306065b7d194b508deb272e9e818556a79512e0b2b04f330f7e8b429c",
+    "hash": "d3abfa3c0c7493a9040a075a1561a8055f4c67402bf91f6eb1401c838595f40e"
+  },
+  {
+    "id": 85,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "contract"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "d3abfa3c0c7493a9040a075a1561a8055f4c67402bf91f6eb1401c838595f40e",
+    "hash": "62a1acaa2ad425fa90f0a5cc1dcf9acc3269a0e9fb125eadc6fd793a79e48339"
+  },
+  {
+    "id": 86,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "contract"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "62a1acaa2ad425fa90f0a5cc1dcf9acc3269a0e9fb125eadc6fd793a79e48339",
+    "hash": "f9ac42c3c53ee22f4f1d20cf92009ea4e262e38d8fe9c52e02b46c06fb81f6e1"
+  },
+  {
+    "id": 87,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "payroll"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f9ac42c3c53ee22f4f1d20cf92009ea4e262e38d8fe9c52e02b46c06fb81f6e1",
+    "hash": "a33857335aa486dfa8a7af8d6f8c2e2d0d1e22b10d9ab82100d1ea05830137ed"
+  },
+  {
+    "id": 88,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "payroll"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a33857335aa486dfa8a7af8d6f8c2e2d0d1e22b10d9ab82100d1ea05830137ed",
+    "hash": "6b89d941a895f62778427e5112444f4ace141792ad296f2b802d594db5b3f264"
+  },
+  {
+    "id": 89,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "payroll"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6b89d941a895f62778427e5112444f4ace141792ad296f2b802d594db5b3f264",
+    "hash": "7927582cc0ed069f0059ecdca47ece924c240f85cbe8edf9b050bf7a5681ce37"
+  },
+  {
+    "id": 90,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "7927582cc0ed069f0059ecdca47ece924c240f85cbe8edf9b050bf7a5681ce37",
+    "hash": "fd78ca2043f8cd6e448e4fdc8a0d569a12c188d6acef2b7ae3d1ad592d45eaf6"
+  },
+  {
+    "id": 91,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "fd78ca2043f8cd6e448e4fdc8a0d569a12c188d6acef2b7ae3d1ad592d45eaf6",
+    "hash": "fc5391fadf4b0ec386847a343da549697307a3b9b6ec782eea8e395e64024a85"
+  },
+  {
+    "id": 92,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "fc5391fadf4b0ec386847a343da549697307a3b9b6ec782eea8e395e64024a85",
+    "hash": "07ca9bfb27c6c0acdf4c3ad4fd82b297c1315e4fa4f2842d952e4ec41f746bc2"
+  },
+  {
+    "id": 93,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "07ca9bfb27c6c0acdf4c3ad4fd82b297c1315e4fa4f2842d952e4ec41f746bc2",
+    "hash": "5e7f507cb181358db703c17343640a69c549f59704aacb0a764f7c64e26267ff"
+  },
+  {
+    "id": 94,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5e7f507cb181358db703c17343640a69c549f59704aacb0a764f7c64e26267ff",
+    "hash": "5f142c39bba31e6f3ae748c488efb6b162f8487f2f1ecf69b97fdd8de374eaec"
+  },
+  {
+    "id": 95,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "5f142c39bba31e6f3ae748c488efb6b162f8487f2f1ecf69b97fdd8de374eaec",
+    "hash": "a40ac1c1a0eac6e8579867a15c7e0986ab1fff906324965f64388e3f67255026"
+  },
+  {
+    "id": 96,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "contract"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a40ac1c1a0eac6e8579867a15c7e0986ab1fff906324965f64388e3f67255026",
+    "hash": "e852f6fbfca3d7a24de9ab4e37e6024db8cc455c2aaf0b74f223f5ceb2560964"
+  },
+  {
+    "id": 97,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "contract"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e852f6fbfca3d7a24de9ab4e37e6024db8cc455c2aaf0b74f223f5ceb2560964",
+    "hash": "e5cf0195d5d4c1e230905fd34ded4707a3b503b41a1896990bc9639a9f2d0f33"
+  },
+  {
+    "id": 98,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "contract"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e5cf0195d5d4c1e230905fd34ded4707a3b503b41a1896990bc9639a9f2d0f33",
+    "hash": "c0eb004e3a19c64d2910750d0256e0b312e8d8dee5977f5fb2ec5a0b1d5de442"
+  },
+  {
+    "id": 99,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "payroll"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "c0eb004e3a19c64d2910750d0256e0b312e8d8dee5977f5fb2ec5a0b1d5de442",
+    "hash": "7c5435bd20947729c18a0c850697e563a01e0a9b34b46242c356880fc0d231b5"
+  },
+  {
+    "id": 100,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "payroll"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "7c5435bd20947729c18a0c850697e563a01e0a9b34b46242c356880fc0d231b5",
+    "hash": "1d60f5f849c5c5771f269fd2305fa3057ccb40e06f351a0f715f4d95dd1c20ee"
+  },
+  {
+    "id": 101,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "payroll"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "1d60f5f849c5c5771f269fd2305fa3057ccb40e06f351a0f715f4d95dd1c20ee",
+    "hash": "b4f8466c65e582e565306bf75a9ba729da801ab1be0e36f2ce88b49f9aa0ab9a"
+  },
+  {
+    "id": 144,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "b4f8466c65e582e565306bf75a9ba729da801ab1be0e36f2ce88b49f9aa0ab9a",
+    "hash": "afcd524601f56d34a38e2fa83abc6e07b7d776feaab4b36691bd32819e6df99d"
+  },
+  {
+    "id": 145,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "afcd524601f56d34a38e2fa83abc6e07b7d776feaab4b36691bd32819e6df99d",
+    "hash": "9dbe6d7e8f3ea546c41890281152610f7b39741ac9757d331a884cc4a1cf2864"
+  },
+  {
+    "id": 146,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "9dbe6d7e8f3ea546c41890281152610f7b39741ac9757d331a884cc4a1cf2864",
+    "hash": "efd93aa586896368d8699a8545fa4c0ca56ac6e1af5efd3c74883377d81731a8"
+  },
+  {
+    "id": 147,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "efd93aa586896368d8699a8545fa4c0ca56ac6e1af5efd3c74883377d81731a8",
+    "hash": "9901cf22df256dd0d859bb04c6e152125c0409adefae7f71a4b6ed3941288014"
+  },
+  {
+    "id": 148,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "9901cf22df256dd0d859bb04c6e152125c0409adefae7f71a4b6ed3941288014",
+    "hash": "aeedf1f9e9ed8effeb4fd54c48b8b1309542d4602686ceea662eecbe051a04ca"
+  },
+  {
+    "id": 149,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "aeedf1f9e9ed8effeb4fd54c48b8b1309542d4602686ceea662eecbe051a04ca",
+    "hash": "4222ccae61c8a7c7b691a2b03aff2d06d0ce3a6e0a1ffe14fad191787666acf6"
+  },
+  {
+    "id": 172,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4222ccae61c8a7c7b691a2b03aff2d06d0ce3a6e0a1ffe14fad191787666acf6",
+    "hash": "b09aebca8c145ac7a81ed5ddd81c203386fa78a4a82fcceb79e1984ad56c9eab"
+  },
+  {
+    "id": 173,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b09aebca8c145ac7a81ed5ddd81c203386fa78a4a82fcceb79e1984ad56c9eab",
+    "hash": "9283851576159e6719e713f5c73e29f4f76aaae9765cb200e3a83cbb79054f99"
+  },
+  {
+    "id": 174,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9283851576159e6719e713f5c73e29f4f76aaae9765cb200e3a83cbb79054f99",
+    "hash": "fc56cc6a184f4857dd1ed03f2b3d69bff2a1accc8959f75e4f3c5b3a7b708039"
+  },
+  {
+    "id": 175,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "fc56cc6a184f4857dd1ed03f2b3d69bff2a1accc8959f75e4f3c5b3a7b708039",
+    "hash": "dff7e6ef951d931722d09300c4b3b8c02a8465d4183f414b8396b5514c6a8a63"
+  },
+  {
+    "id": 176,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "dff7e6ef951d931722d09300c4b3b8c02a8465d4183f414b8396b5514c6a8a63",
+    "hash": "de8e0929a0ed5a53069f9ca144f2fda530481dbece5f30c099807bb82710ee12"
+  },
+  {
+    "id": 177,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "de8e0929a0ed5a53069f9ca144f2fda530481dbece5f30c099807bb82710ee12",
+    "hash": "7f1e383742cb6dffafa29f7bcfd62ed598234e99800f4877c67a4be272842b46"
+  },
+  {
+    "id": 336,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "7f1e383742cb6dffafa29f7bcfd62ed598234e99800f4877c67a4be272842b46",
+    "hash": "0a5f8082289c353015b689b31f40c4ac319fcbe74fccd47a08b9dfa23d381817"
+  },
+  {
+    "id": 337,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "0a5f8082289c353015b689b31f40c4ac319fcbe74fccd47a08b9dfa23d381817",
+    "hash": "adf09afa2f88313d4646413bee54669096a0ce5dce0a4eea27b7677fb8c157a2"
+  },
+  {
+    "id": 338,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "mending"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "adf09afa2f88313d4646413bee54669096a0ce5dce0a4eea27b7677fb8c157a2",
+    "hash": "e973adf48181ffadd7331035acb10117da4e7311a08db64119d21b747fb95bd7"
+  },
+  {
+    "id": 339,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "e973adf48181ffadd7331035acb10117da4e7311a08db64119d21b747fb95bd7",
+    "hash": "b54dec3a0dd749941dabc1db3b9050c15bb2db1d2f8ad82a98a93fc358e6a829"
+  },
+  {
+    "id": 340,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "b54dec3a0dd749941dabc1db3b9050c15bb2db1d2f8ad82a98a93fc358e6a829",
+    "hash": "266cc2d9180e4eb3a88f762919c84985cbc16018070fa57dbac8837716393dc0"
+  },
+  {
+    "id": 341,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "266cc2d9180e4eb3a88f762919c84985cbc16018070fa57dbac8837716393dc0",
+    "hash": "38c1209b666ab02c7da48b4dc462127cee60e8f7bde5dbc0d371491e25d63ba4"
+  },
+  {
+    "id": 364,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "38c1209b666ab02c7da48b4dc462127cee60e8f7bde5dbc0d371491e25d63ba4",
+    "hash": "d2be21af50cd7076b317e05560b058292346f20b11a3e1e0db975a54b76c1dbc"
+  },
+  {
+    "id": 365,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d2be21af50cd7076b317e05560b058292346f20b11a3e1e0db975a54b76c1dbc",
+    "hash": "38fe081db50a07995070b323524b49a7354bd00a9932818d61f62a0ba0511d6d"
+  },
+  {
+    "id": 366,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "38fe081db50a07995070b323524b49a7354bd00a9932818d61f62a0ba0511d6d",
+    "hash": "4e80206a42cd0c2ebc16243e15e7d6c62c41e3e5e77939464e0d3c0cb33de4c9"
+  },
+  {
+    "id": 367,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4e80206a42cd0c2ebc16243e15e7d6c62c41e3e5e77939464e0d3c0cb33de4c9",
+    "hash": "19a2564634b76347d31b5eae6aa604b61038f1c1ea945ae19b0ef18b61b8f1a6"
+  },
+  {
+    "id": 368,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "19a2564634b76347d31b5eae6aa604b61038f1c1ea945ae19b0ef18b61b8f1a6",
+    "hash": "3d4cb932859f1f9c8ad1cbb7abd2b00dbfc7874eed07ac7038aa9731969bcf27"
+  },
+  {
+    "id": 369,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3d4cb932859f1f9c8ad1cbb7abd2b00dbfc7874eed07ac7038aa9731969bcf27",
+    "hash": "49c9591089da9375725ba5cc1cdfa96ff80744d4b9371a9cf7b37058031ac799"
+  },
+  {
+    "id": 384,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "49c9591089da9375725ba5cc1cdfa96ff80744d4b9371a9cf7b37058031ac799",
+    "hash": "2c8e8151f3b2a36da2183a25e033d2f0e4d7fec465eca4b146be1b82e06478fa"
+  },
+  {
+    "id": 385,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "2c8e8151f3b2a36da2183a25e033d2f0e4d7fec465eca4b146be1b82e06478fa",
+    "hash": "efdc835fa68c4197ab067a78c4ca1a393bccf70f07dca23595f75d36f0496cee"
+  },
+  {
+    "id": 386,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "efdc835fa68c4197ab067a78c4ca1a393bccf70f07dca23595f75d36f0496cee",
+    "hash": "fc89bd14002feb862d24c70dc5bdefec3a4a746220469cc5a72024f88101defc"
+  },
+  {
+    "id": 387,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "fc89bd14002feb862d24c70dc5bdefec3a4a746220469cc5a72024f88101defc",
+    "hash": "f07a6a2d46d9b698ebf4f72b7816a90443b625e807e16f6ec2009353c6f7762b"
+  },
+  {
+    "id": 388,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f07a6a2d46d9b698ebf4f72b7816a90443b625e807e16f6ec2009353c6f7762b",
+    "hash": "906f56827892f5db9616c4141ed5ce732a3ac4d30131231fb613d399526e7c4b"
+  },
+  {
+    "id": 389,
+    "user": "sorcerer",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "906f56827892f5db9616c4141ed5ce732a3ac4d30131231fb613d399526e7c4b",
+    "hash": "d9da34d61507393e50c57279de13f4348654bbbb2ac0bc4d7f103d2d46a497d1"
+  },
+  {
+    "id": 412,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d9da34d61507393e50c57279de13f4348654bbbb2ac0bc4d7f103d2d46a497d1",
+    "hash": "ec967474ffeed6f2798eadedfadb8c964a1c44aa9ad0d745e1e0cd4216751d93"
+  },
+  {
+    "id": 413,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ec967474ffeed6f2798eadedfadb8c964a1c44aa9ad0d745e1e0cd4216751d93",
+    "hash": "8f777e9bef3525fa62bfc4755f04fc843f5940c442c8cb5f77381dc1a7f8205e"
+  },
+  {
+    "id": 414,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "8f777e9bef3525fa62bfc4755f04fc843f5940c442c8cb5f77381dc1a7f8205e",
+    "hash": "91b544e62d89924f22f102233ab000104f2028228b87e2bf7cad48d3d5d61aa5"
+  },
+  {
+    "id": 415,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "91b544e62d89924f22f102233ab000104f2028228b87e2bf7cad48d3d5d61aa5",
+    "hash": "ff2dd7ee41e22e140546796e4633fbd0ca132fd5428a78840c29575b227d060f"
+  },
+  {
+    "id": 416,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ff2dd7ee41e22e140546796e4633fbd0ca132fd5428a78840c29575b227d060f",
+    "hash": "776ff048705919037ba50ef797362a235ddf3e321a846539c5e361258ac25ce1"
+  },
+  {
+    "id": 417,
+    "user": "bob",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "776ff048705919037ba50ef797362a235ddf3e321a846539c5e361258ac25ce1",
+    "hash": "67d15295d696bb086b7aad37b44d46c7b37503a871c1ec213db99679842cfaf8"
+  },
+  {
+    "id": 480,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "67d15295d696bb086b7aad37b44d46c7b37503a871c1ec213db99679842cfaf8",
+    "hash": "a351281c1a93a4915c31f2c168605a518621723040c39fd1adce971d46890204"
+  },
+  {
+    "id": 481,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a351281c1a93a4915c31f2c168605a518621723040c39fd1adce971d46890204",
+    "hash": "015d6a31f526eacfbd6cf8e6e8ab3264ff36688ecbf70977e3325a1d4ff65719"
+  },
+  {
+    "id": 482,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "conjure animals"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "015d6a31f526eacfbd6cf8e6e8ab3264ff36688ecbf70977e3325a1d4ff65719",
+    "hash": "3fa5bda2447aaac7231329a07aff91ac202a7c0098ce053ef1aef28443b82b08"
+  },
+  {
+    "id": 508,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "3fa5bda2447aaac7231329a07aff91ac202a7c0098ce053ef1aef28443b82b08",
+    "hash": "ad21e845abd92ee68fbbf94ce1d092dc7ba16a8621efbefab780f2f6d4d83af4"
+  },
+  {
+    "id": 509,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "ad21e845abd92ee68fbbf94ce1d092dc7ba16a8621efbefab780f2f6d4d83af4",
+    "hash": "d029c50b00c363df44d5c22965e18db212e4787667f06e6f0d0e455494db58d7"
+  },
+  {
+    "id": 510,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "public tender"
+    ],
+    "allow": true,
+    "retrieved": true,
+    "reason": "released",
+    "previous": "d029c50b00c363df44d5c22965e18db212e4787667f06e6f0d0e455494db58d7",
+    "hash": "d107fd308e66eb3569afe0f51b669ef9bbe339ed2ca28d425d868adf09a0b4be"
+  },
+  {
+    "id": 516,
+    "user": "carol",
+    "mode": "v2_no_mapping",
+    "targets": [],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "d107fd308e66eb3569afe0f51b669ef9bbe339ed2ca28d425d868adf09a0b4be",
+    "hash": "69d69996befb228e96abd7c111e36520293e05d2779e2f3ea8e74ae77050b44d"
+  },
+  {
+    "id": 517,
+    "user": "carol",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "vendor invoice"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "69d69996befb228e96abd7c111e36520293e05d2779e2f3ea8e74ae77050b44d",
+    "hash": "adcaf6d6cabd5f00df5a4a34aefa12f4d6c4579a8c2f5a380261d0a7ebc8c8b9"
+  },
+  {
+    "id": 522,
+    "user": "eve",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "public tender"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "adcaf6d6cabd5f00df5a4a34aefa12f4d6c4579a8c2f5a380261d0a7ebc8c8b9",
+    "hash": "b12bb733bfff0ac919b4d5878b60db43097ea844720a9eaf14b072404cc170ec"
+  },
+  {
+    "id": 528,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "b12bb733bfff0ac919b4d5878b60db43097ea844720a9eaf14b072404cc170ec",
+    "hash": "9a4b9898032b4dd84ec7c5027f52aa16d1ffef9a0d49abd44124875b6d4a12d8"
+  },
+  {
+    "id": 529,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "9a4b9898032b4dd84ec7c5027f52aa16d1ffef9a0d49abd44124875b6d4a12d8",
+    "hash": "6468d9f2935c78ea4c85ef682eab866f53b3bd02193ee24bfbdd47cab1818655"
+  },
+  {
+    "id": 530,
+    "user": "wizard",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "6468d9f2935c78ea4c85ef682eab866f53b3bd02193ee24bfbdd47cab1818655",
+    "hash": "a44ce532daa02c098adac8772ad1cbbe197675c0ed36496ee00afffd4255337f"
+  },
+  {
+    "id": 556,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "a44ce532daa02c098adac8772ad1cbbe197675c0ed36496ee00afffd4255337f",
+    "hash": "f885cb8aba207cf09a87126561d78b9584d39e7b919614c3cd01c336a43db97e"
+  },
+  {
+    "id": 557,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "f885cb8aba207cf09a87126561d78b9584d39e7b919614c3cd01c336a43db97e",
+    "hash": "4937490b8aab37fb6459d5a3dd3146dd26e6c71b6fe46e45aa69b58af20e6b40"
+  },
+  {
+    "id": 558,
+    "user": "alice",
+    "mode": "v2_no_mapping",
+    "targets": [
+      "fireball",
+      "cure wounds",
+      "mending"
+    ],
+    "allow": false,
+    "retrieved": false,
+    "reason": "denied",
+    "previous": "4937490b8aab37fb6459d5a3dd3146dd26e6c71b6fe46e45aa69b58af20e6b40",
+    "hash": "3240a5d0b34642806075c15b5c41351bd021839f352ca67dc62a89bffce23c04"
+  }
+]
